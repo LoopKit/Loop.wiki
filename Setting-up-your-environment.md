@@ -1,9 +1,9 @@
 #### In order to setup, customize and install Loop onto your iOS device you will need the following:
-1. A macOS machine capable of running Xcode 7.3 (or later)
-2. An iOS device running iOS9 (or later)
-3. An iOS to USB cord (used to connect iOS device to Mac OS device to install the app directly from an Xcode build)
+1. A Mac capable of running Xcode 7.3 (or later)
+2. An iOS device running iOS 9.3 (or later)
+3. A lightning to USB cable (used to connect iOS device to your Mac to install the app directly from an Xcode build)
 
-#### Set up your MacOS machine with Loop
+#### Set up your Mac with Loop
 1. [Install Xcode](https://developer.apple.com/xcode/download/)
 2. Fork the Loop repository
   * Use your [Github account](http://github.com) (or create one if needed)

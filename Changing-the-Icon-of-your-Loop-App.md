@@ -8,9 +8,9 @@
 
 ## Some additional icons for your Loop
 
-60@2x.png
+[60@2x.png](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@2x.png?raw=true)
 ![iOS 602x.png](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@2x.png?raw=true)
-60@3x.png
+[60@3x.png](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png?raw=true)
 ![iOS 603x.png](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png?raw=true)
 
 

@@ -4,7 +4,7 @@
 3. A lightning to USB cable (used to connect iOS device to your Mac to install the app directly from an Xcode build)
 
 #### Set up your Mac with Loop
-1. [Install Xcode](https://developer.apple.com/xcode/download/)
+1. [Download Xcode from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
 2. Fork the Loop repository
   * Use your [Github account](http://github.com) (or create one if needed)
   * Go to the [Loop repository](https://github.com/loudnate/loop) 

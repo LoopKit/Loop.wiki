@@ -15,6 +15,7 @@ Below are some example icons from other Loop users:
 [![Icon by Nate Racklyeft](https://github.com/loudnate/Loop/blob/naterade/Loop/Assets.xcassets/AppIcon.appiconset/76%402x.png?raw=true)](https://github.com/loudnate/Loop/blob/naterade/Loop/Assets.xcassets/AppIcon.appiconset/76%402x.png)
 [![Icon by Jeremy M Lucas](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png?raw=true)](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png)
 [![Icon by Nate Racklyeft](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png?raw=true)](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png)
+![Icon by Ali Mazaheri](https://github.com/amazaheri/Loop/blob/dev/Loop/Assets.xcassets/AppIcon.appiconset/83.5%402x.png)
 
 ### Renaming the Target
 

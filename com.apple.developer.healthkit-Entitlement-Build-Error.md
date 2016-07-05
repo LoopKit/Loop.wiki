@@ -1,6 +1,10 @@
 When building if you get the following error
 
-`No matching provisioning profiles found: None of the valid provisioning profiles allowed the specified entitlement: com.apple.developer.healthkit.`
+```
+No matching provisioning profiles found: 
+None of the valid provisioning profiles allowed the specified entitlement: 
+com.apple.developer.healthkit.
+```
 
 The Fix:
 

@@ -16,3 +16,10 @@ Below are some example icons from other Loop users:
 [![Icon by Jeremy M Lucas](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png?raw=true)](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/60@3x.png)
 [![Icon by Nate Racklyeft](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png?raw=true)](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png)
 ![Icon by Ali Mazaheri](https://github.com/amazaheri/Loop/blob/dev/Loop/Assets.xcassets/AppIcon.appiconset/83.5%402x.png)
+
+## Changing the app name
+1. Open `Info.plist`
+2. Click the ⊕ button in the first row
+3. Choose `Bundle display name` from the list (or `CFBundleDisplayName`)
+4. Set the `Type` to `String`
+5. Set the `Value` to your custom app name

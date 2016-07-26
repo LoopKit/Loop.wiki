@@ -4,6 +4,9 @@ There are 2 values you need to enter to log data to mLab (Database, API Key)
 
 First you will need to enable API Access in mLab and obtain your API Key.  Then you need to get the database name.  Once you have these two pieces of information you can enter them in Loop. 
 
+## Create an mLab Account
+Go Here: [https://mlab.com/signup/](https://mlab.com/signup/)
+
 ## Obtain your API key:
 
 1.) Log in to the mLab management portal

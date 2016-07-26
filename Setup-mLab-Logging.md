@@ -20,7 +20,7 @@ If you don't already have an mLab account Go Here: [https://mlab.com/signup/](ht
 6.) (Optional) If you want to update the current key, click “Regenerate API key”
 
 ## Get Database Name:
-If you have already configured mLab for Nightscout in the past when you log in to mLab you will see an initial dashboard with database "Names".  The names will start with some string of characters and a "/"  like "ds019283/nightscout"  the portion you need to enter in Loop is the "nightscout".  You can also create a separate database just for loop and use that if you wish.
+If you have already configured mLab for Nightscout in the past when you log in to mLab you will see an initial dashboard with database "Names".  The names will start with some string of characters and a "/"  like "ds019283/nightscout"  the portion you need to enter in Loop is the "nightscout" portion of the name.  You can also create a separate database just for loop and use that if you wish using the "Create New" button.
 
 To see what databases your mLab account has available you can go to this URL Replace [YOUR_API_KEY_HERE]
 https://api.mlab.com/api/1/databases?apiKey=[YOUR_API_KEY_HERE] with the API Key you got in the first part.  It will return a list of database names you can use to log data.

@@ -30,5 +30,5 @@ https://api.mlab.com/api/1/databases?apiKey=[YOUR_API_KEY_HERE]
 
 It will return a list of database names you can use to log data.
 
-## Put it in loop:
+## Put it in Loop:
 Enter the Database and API Key into the Loop App > Settings > mLab > (Database , API Key) fields and press the [Add Settings] button.  (It may be easier to email yourself the api key and copy it in iOS rather than typing it in.)

@@ -10,9 +10,13 @@ If you don't already have an mLab account Go Here: [https://mlab.com/signup/](ht
 ## Obtain your API key:
 
 1.) Log in to the mLab management portal
+
 2.) Click your username (not the account name) in the upper right-hand corner to open your account user profile
+
 3.) If you are already in the account details page, then click on the row with your username in the Account Users section
+
 4.) If the status is showing as “Data API Access: Disabled” in the “API Key” section, click the “Enable Data API access” button
+
 5.) Once Data API access is enabled, your current API key will be displayed in the “API key”
 
 ![](http://docs.mlab.com/assets/screenshot-apikey.png)

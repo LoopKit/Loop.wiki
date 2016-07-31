@@ -4,7 +4,7 @@ Yes.  For more details see [https://github.com/openaps/docs/blob/master/docs/doc
 
 ### Can I open loop (watch recommendations and act on them by hand if I'd like). 
 
-Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations show up and you can tap those recommendations to enact the recommended temp basal.
+Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
 
 ###Do I need the RileyLink or DexcomG5 iOS Apps to run Loop? 
 

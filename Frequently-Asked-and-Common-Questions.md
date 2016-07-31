@@ -29,9 +29,13 @@ This is the state of your CGM sensor (Dexcom). 07 means all is well. There are o
 
 For safety reasons, if your BG is below the range you've entered in your settings it will not recommend that you bolus. 
 
-###What is Amplitude? How can I find out more. 
+###What is Amplitude? How can I find out more?
 
-It is a mobile analytics solution (amplitude.com) that some users have used to track things like how often they open the app, where they tap and click along the way. This is not required unless you'd like to keep track of that type of data.
+It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that some users have used to track things like how often they open the app, where they tap and click along the way. This is not required unless you'd like to keep track of that type of data.
+
+### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
+No.  You can install apps you build on your own device without a paid account.   However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
+
 
 # Extra Loop UI Features
 

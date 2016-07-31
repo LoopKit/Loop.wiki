@@ -8,7 +8,7 @@ Yes. Simply leave the Closed Loop turned off in your settings and you will see r
 
 ### Do I need the RileyLink or Dexcom G5 iOS apps to run Loop? 
 
-No. The functionality needed to communicate with your pump and CGM are embedded in Loop. Only one application can connect to a RileyLink via Bluetooth at one time. Most if not all of the features in the RileyLink App are embedded in Loop so you may only need Loop.
+No. The functionality needed to communicate with your pump and CGM are embedded in Loop. Only one application can connect to a RileyLink via Bluetooth at one time, so you are better off not running the RileyLink app if you are running Loop; most if not all of the features in the RileyLink app are embedded in Loop so you may only need Loop.  However, you *can* run the Dexcom G5 app alongside Loop if you want to use that to separately monitor your CGM data. 
 
 ### What does each of the graphs mean?
 

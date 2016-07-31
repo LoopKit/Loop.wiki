@@ -2,7 +2,7 @@
 
 Yes.  For more details see [https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md](https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md) 
 
-### Can I open loop (watch recommendations and act on them by hand if I'd like). 
+### Can I open loop, i.e. can I watch recommendations and act on them by hand if I'd like? 
 
 Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
 

@@ -6,9 +6,9 @@ Yes.  For more details see [https://github.com/openaps/docs/blob/master/docs/doc
 
 Yes! Simply leave the Closed Loop turned off in your settings.
 
-###Do I need the RileyLink or DexcomG5 apps to run Loop? 
+###Do I need the RileyLink or DexcomG5 iOS Apps to run Loop? 
 
-No, the functionality needed to talk with your pump and CGM are embedded in Loop.
+No, the functionality needed to talk with your pump and CGM are embedded in Loop.  Only 1 app can connect to the RileyLink at a time.  Most if not all of the features in the RileyLink App are embedded in Loop.
 
 ### What does each of the graphs mean?
 

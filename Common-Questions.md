@@ -1,22 +1,64 @@
-## Common Questions
-* Does Loop require the same pump firmware versions that are needed for other OpenAPS based systems? Yes. 
-* Can I open loop (watch recommendations and act on them by hand if I'd like). Yes! Simply leave the Closed Loop turned off in your settings.
-* Do I need the RileyLink or DexcomG5 apps to run Loop? No, the functionality needed to talk with your pump and CGM are embedded in Loop.
-* What does each of the graphs mean?
+# Common Questions
+### Does Loop require the same pump firmware versions that are needed for other OpenAPS based systems? 
+
+Yes.  For more details see [https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md](https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md) 
+
+### Can I open loop (watch recommendations and act on them by hand if I'd like). 
+
+Yes! Simply leave the Closed Loop turned off in your settings.
+
+###Do I need the RileyLink or DexcomG5 apps to run Loop? 
+
+No, the functionality needed to talk with your pump and CGM are embedded in Loop.
+
+### What does each of the graphs mean?
     * Blue = your BG values. The background box is your target range.
     * Orange = Insulin on Board (above or below your normal basal rates)
     * Green = Temp basal rates as set each 5 minute window. Note, sometimes you may see them bounce slightly above and below zero (on x23 pumps). This has to do with the MySentry readings not having a 3 decimal precision. Sometimes you may get the same reading in a 5 minute window which implies below or above normal expectation. It's still delivering as per your Basal schedule.
     * Yellow = Carbs on board.
-* Why do I often see no recommended basal. Is it working? When Loop calculates a recommended change it will show up in the recommendation row. If you are running a closed loop the recommendation will disappear as soon as it is sent to the pump. So it may only be visible for a minute or two.
-* What is sensor state? This is the state of your CGM sensor (Dexcom). 07 means all is well. There are other state codes for example when you need to change your sensor. Feel free to add those codes and reasons here in the Wiki as you come across them.
-* Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? For safety reasons, if your BG is below the range you've entered in your settings it will not recommend that you bolus. 
-* What is Amplitude? How can I find out more. It is a mobile analytics solution (amplitude.com) that some users have used to track things like how often they open the app, where they tap and click along the way. This is not required unless you'd like to keep track of that type of data.
 
-## Hidden Features
-* If you click on the charts you can drill down to more detail. Examples: BG opening Dexcom app, COB to edit past carb entries
-* Carb entries can be edited. Decided to eat at a different time than you thought when you pre-entered your carbs (as a pre-bolus)? You can change the time, amount and even absorption time after the fact.
-* If you receive a Bolus failure as an iOS push notification you can swipe the notification to retry your bolus right from the notification screen.
-* You can press on a recommended bolus to enact it immediately. Helpful if you are open looping.
-* Have more than one RileyLink? You can go in and edit the name of your RL by clicking on the name. Be sure to wait ~5 seconds after setting and saving for it to take effect.
-* A heavy press on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
-* Carbs are read/write from Carbs in Health Kit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.
+### Why do I often see no recommended basal. Is it working? 
+
+When Loop calculates a recommended change it will show up in the recommendation row. If you are running a closed loop the recommendation will disappear as soon as it is sent to the pump. So it may only be visible for a minute or two.
+
+###What is sensor state? 
+
+This is the state of your CGM sensor (Dexcom). 07 means all is well. There are other state codes for example when you need to change your sensor. Feel free to add those codes and reasons here in the Wiki as you come across them.
+
+###Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
+
+For safety reasons, if your BG is below the range you've entered in your settings it will not recommend that you bolus. 
+
+###What is Amplitude? How can I find out more. 
+
+It is a mobile analytics solution (amplitude.com) that some users have used to track things like how often they open the app, where they tap and click along the way. This is not required unless you'd like to keep track of that type of data.
+
+# Extra Loop UI Features
+
+###If you click on the charts you can drill down to more detail. 
+
+Examples: Tap on BG opens Dexcom app, 
+Tap on COB to edit past carb entries
+
+###Carb entries can be edited. 
+
+Decided to eat at a different time than you thought when you pre-entered your carbs (as a pre-bolus)? You can change the time, amount and even absorption time after the fact.
+
+###Bolus Failure Notification Retry
+
+If you receive a Bolus failure as an iOS push notification you can swipe the notification to retry your bolus right from the notification screen.
+
+###Recommended Bolus Enact 
+You can press on a recommended bolus to enact it immediately. Helpful if you are open looping.
+
+###Have more than one RileyLink? 
+
+You can go in and edit the name of your RL by clicking on the name. Be sure to wait ~5 seconds after setting and saving for it to take effect.
+
+###Enter Carbs and Bolus on Apple Watch
+
+A heavy press on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
+
+### Carb Entry from other Apps
+
+Carbs are read/write from Carbs in Health Kit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.

@@ -36,3 +36,6 @@ It will return a list of database names you can use to log data.
 
 ## Put it in Loop:
 Enter the Database and API Key into the Loop App > Settings > mLab > (Database , API Key) fields and press the [Add Settings] button.  (It may be easier to email yourself the api key and copy it in iOS rather than typing it in.)
+
+## Troubleshooting
+If you continue to get connection errors you may want to consider regenerating your API key and trying a fresh one.

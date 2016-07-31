@@ -1,5 +1,4 @@
-# Common Questions
-### Does Loop require the same pump firmware versions that are needed for other OpenAPS based systems? 
+###Does Loop require the same pump firmware versions that are needed for other OpenAPS based systems? 
 
 Yes.  For more details see [https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md](https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md) 
 
@@ -12,6 +11,7 @@ Yes! Simply leave the Closed Loop turned off in your settings.
 No, the functionality needed to talk with your pump and CGM are embedded in Loop.
 
 ### What does each of the graphs mean?
+
     * Blue = your BG values. The background box is your target range.
     * Orange = Insulin on Board (above or below your normal basal rates)
     * Green = Temp basal rates as set each 5 minute window. Note, sometimes you may see them bounce slightly above and below zero (on x23 pumps). This has to do with the MySentry readings not having a 3 decimal precision. Sometimes you may get the same reading in a 5 minute window which implies below or above normal expectation. It's still delivering as per your Basal schedule.

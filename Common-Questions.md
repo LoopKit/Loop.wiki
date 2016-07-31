@@ -19,5 +19,5 @@
 * If you receive a Bolus failure as an iOS push notification you can swipe the notification to retry your bolus right from the notification screen.
 * You can press on a recommended bolus to enact it immediately. Helpful if you are open looping.
 * Have more than one RileyLink? You can go in and edit the name of your RL by clicking on the name. Be sure to wait ~5 seconds after setting and saving for it to take effect.
-* A heavy press on the BG screen on your Apple Phone will allow you to enter a bolus or carbs from your wrist.
-* Carbs are read/write from Carbs in Health Kit. You can use a different app such as myfitnesspal to enter your meals and carbs and they will carry over into Loop. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop if you want to make an edit.
+* A heavy press on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
+* Carbs are read/write from Carbs in Health Kit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.

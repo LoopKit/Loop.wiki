@@ -2,7 +2,6 @@
 * Does Loop require the same pump firmware versions that are needed for other OpenAPS based systems? Yes. 
 * Can I open loop (watch recommendations and act on them by hand if I'd like). Yes! Simply leave the Closed Loop turned off in your settings.
 * Do I need the RileyLink or DexcomG5 apps to run Loop? No, the functionality needed to talk with your pump and CGM are embedded in Loop.
-* How do I set up my RileyLink to work with Loop? Turn on your RileyLink. Go into Loop Settings and your RL should appear. Flip the switch on and then click on the right arrow. Then look for MySentry pair, tap on it and follow the instructions.
 * What does each of the graphs mean?
     * Blue = your BG values. The background box is your target range.
     * Orange = Insulin on Board (above or below your normal basal rates)

@@ -36,6 +36,36 @@ It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that s
 ### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
 No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
 
+### My Loop is reporting that it hasn't run in a while what could be wrong?
+
+There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
+
+1. Bluetooth Communications Issues
+Bluetooth issues are pretty hard to recognize as the application will look like it's working properly.  One way of testing is to use the RileyLink Configuration and Run a Tune.
+
+[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz / Tune] >..
+
+If this is successful run "Get Pump Model" as well.  If you are having communications issues you can always reset Bluetooth on your iPhone.  
+
+[Settings] > [Bluetooth]> [On/Off Toggle]  
+
+1. CGM Data Issues
+
+It's pretty easy to see if you are having issues reading your CGM data when using Dexcom G5.  The Lates CGM will tell you the last time it was read from the CGM.  The Dexcom G5 broadcasts every 5 minutes so if the date and time is older than 5 minutes you may be having communications issues with the G5.  Open the Dexcom App and take a look.  A Bluetooth reset can help here too..
+
+[Settings] > [Bluetooth]> [On/Off Toggle]
+
+1. General App Issue
+
+Sometimes the Loop App has an internal issue, and you may need to reset the App.  To do so just Kill the App by double pressing the [Home] Button and swiping [Up] on the Loop App.  Relaunch the Loop App and open the RileyLink Settings and Run Tune.
+
+[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
+
+It can take up to 11 minutes for Loop to collect both CGM and Pump Data needed to properly recommend temp basals and start "Looping".  Be Patient.
+
+1. RileyLink not responding
+
+If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding.
 
 # Extra Loop UI Features
 

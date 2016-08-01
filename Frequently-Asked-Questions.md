@@ -70,9 +70,9 @@ If you've reset Bluetooth and the Loop App and still are having issues communica
 
 [Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
 
-**5. Battery
+**5. Battery voltage low**
 
-Loop like to use Batteries (especially in older x22 pumps).  This is because we are asking the pump to use it's radio in a way that it was not originally intended.  That's ok we just need to be mindful of the batteries.  If you are continually getting communications timeouts when running Commands from RileyLink try and remember the last time you change the battery in the pump.  Most users have found on x22 pumps a Lithium battery will last about 7 days.  After that it's hit or miss.  The pump will tell you the battery is full but it will not be able to send information out.
+Loop like to use Batteries (especially in older x22 pumps).  This is because we are asking the pump to use it's radio in a way that it was not originally intended.  That's ok we just need to be mindful of the batteries.  If you are continually getting communications timeouts when running Commands from RileyLink try and remember the last time you change the battery in the pump.  Most users have found on x22 pumps a Lithium battery will last about 7 days.  After that it's hit or miss.  The pump screen will show that the battery is full but it will not be able to use it's radio.
 
 # Extra Loop UI Features
 

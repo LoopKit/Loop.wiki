@@ -41,6 +41,7 @@ No.  You can install apps you build on your own device without a paid account. H
 There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
 
 **1. Bluetooth Communications Issues**
+
 Bluetooth issues are pretty hard to recognize as the application will look like it's working properly.  One way of testing is to use the RileyLink Configuration and Run a Tune.
 
 [Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz / Tune] >..
@@ -65,7 +66,13 @@ It can take up to 11 minutes for Loop to collect both CGM and Pump Data needed t
 
 **4. RileyLink not responding**
 
-If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding.
+If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding.  If you reset the RileyLink be sure to run a Pump Tune when it is back on to initiate communications.
+
+[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
+
+**5. Battery
+
+Loop like to use Batteries (especially in older x22 pumps).  This is because we are asking the pump to use it's radio in a way that it was not originally intended.  That's ok we just need to be mindful of the batteries.  If you are continually getting communications timeouts when running Commands from RileyLink try and remember the last time you change the battery in the pump.  Most users have found on x22 pumps a Lithium battery will last about 7 days.  After that it's hit or miss.  The pump will tell you the battery is full but it will not be able to send information out.
 
 # Extra Loop UI Features
 

@@ -23,7 +23,12 @@ When Loop calculates a recommended change it will show up in the recommendation 
 
 ### What is sensor state? 
 
-This is the state of your CGM sensor (Dexcom). 06 means all is well, 07 means calibration is requested, etc. There are other state codes for example when you need to change your sensor. Feel free to add those codes and reasons here in the Wiki as you come across them.
+This is the state of your CGM sensor (Dexcom). Feel free to add those codes and reasons here in the Wiki as you come across them.
+* 01 - Change sensor now
+* 02 - In 2 hour warmup
+* 04 - Enter BG Now after a warmup
+* 06 - All is well
+* 07 - Calibration requested
 
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 

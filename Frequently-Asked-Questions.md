@@ -41,6 +41,13 @@ It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that s
 ### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
 No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
 
+### My pump is having trouble receiving temp basal from Loop.
+
+1. You must use Insulin Rate (not % of Basal) in order to be able to Loop. To set this on your MM pump, go to Basal -> Basal Setup -> Temp Basal Type -> Insulin Rate (U/H) 
+2. Make sure your pump is not suspended.
+3. Make sure you are not in the middle of a Square or Dual Wave bolus that you have entered manually into your pump.
+4. Check your battery. If it is showing 25% or less you may want to try a new one. Intermittent comms issues may be preventing the temp basal from being set.
+
 ### My Loop is reporting that it hasn't run in a while what could be wrong?
 
 There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
@@ -57,7 +64,7 @@ If this is successful run "Get Pump Model" as well.  If you are having communica
 
 **2. CGM Data Issues**
 
-It's pretty easy to see if you are having issues reading your CGM data when using Dexcom G5.  The Lates CGM will tell you the last time it was read from the CGM.  The Dexcom G5 broadcasts every 5 minutes so if the date and time is older than 5 minutes you may be having communications issues with the G5.  Open the Dexcom App and take a look.  A Bluetooth reset can help here too..
+It's pretty easy to see if you are having issues reading your CGM data when using Dexcom G5.  The Latest CGM will tell you the last time it was read from the CGM.  The Dexcom G5 broadcasts every 5 minutes so if the date and time is older than 5 minutes you may be having communications issues with the G5.  Open the Dexcom App and take a look.  A Bluetooth reset can help here too..
 
 [Settings] > [Bluetooth]> [On/Off Toggle]
 

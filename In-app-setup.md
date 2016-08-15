@@ -8,3 +8,5 @@
 6. Press MySentry Pair and follow the instructions (523/723 pumps only)
 7. Test: try to get pump model and read remaining insulin to ensure communication is working. Note, you may want to `Change Time` which will update the time on your pump to exactly match what is on your iOS device.
 8. Add the rest of your settings (G5 TransmitterID if you have one, basal rates, etc). Be sure to keep an offline copy of all of your settings each time you make adjustments.
+9. To enable NightScout uploading, make sure the blue highlight is on the left side
+![](https://files.gitter.im/loudnate/LoopKit/1V5S/thumb/IMG_5603.jpg)

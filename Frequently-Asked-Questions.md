@@ -6,9 +6,13 @@ Only a subset of older MM pumps support remote insulin dosing commands. For more
 
 Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
 
-### Do I need the RileyLink or Dexcom G5 iOS apps to run Loop? 
+### Do I need the RileyLink iOS app to run Loop? 
 
-No. The functionality needed to communicate with your pump and CGM are embedded in Loop. Only one application can connect to a RileyLink via Bluetooth at one time, so you are better off not running the RileyLink app if you are running Loop; most if not all of the features in the RileyLink app are embedded in Loop so you may only need Loop.  However, you *can* run the Dexcom G5 app alongside Loop if you want to use that to separately monitor your CGM data. 
+No. The functionality needed to communicate with your pump and CGM are embedded in Loop. Only one application can connect to a RileyLink via Bluetooth at one time, so you are better off not running the RileyLink app if you are running Loop; most if not all of the features in the RileyLink app are embedded in Loop so you may only need Loop.  
+
+### If I am a G5 user, do I need the Dexcom G5 iOS app to run Loop? 
+
+You need to make sure that your BG values make it into Apple's HealthKit. Dexcom G5 users will want to run the Dexcom G5 App along with Loop. You will want to turn on Health connection inside the settings of your G5 app. Additionally, if you are hoping to use Nightscout, be sure to take the [Dexcom Share approach](http://www.nightscout.info/wiki/welcome/nightscout-with-ios-and-dexcom-share/nightscout-bridge-for-dexcom-g5) to get your BG into Nightscout.
 
 ### What does each of the graphs mean?
 

@@ -12,7 +12,7 @@ No. The functionality needed to communicate with your pump and CGM are embedded 
 
 ### If I am a G5 user, do I need the Dexcom G5 iOS app to run Loop? 
 
-You need to make sure that your BG values make it into Apple's HealthKit. Dexcom G5 users will want to run the Dexcom G5 App along with Loop. You will want to turn on Health connection inside the settings of your G5 app. Additionally, if you are hoping to use Nightscout, be sure to take the [Dexcom Share approach](http://www.nightscout.info/wiki/welcome/nightscout-with-ios-and-dexcom-share/nightscout-bridge-for-dexcom-g5) to get your BG into Nightscout.
+You need to make sure that your BG values make it into Apple's HealthKit. Dexcom G5 users will want to run the Dexcom G5 App along with Loop. Turn on Health connection inside the settings of your G5 app. The [Dexcom Share approach](http://www.nightscout.info/wiki/welcome/nightscout-with-ios-and-dexcom-share/nightscout-bridge-for-dexcom-g5) can be used to get your BG into Nightscout.
 
 ### What does each of the graphs mean?
 

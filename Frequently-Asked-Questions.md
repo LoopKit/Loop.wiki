@@ -83,7 +83,7 @@ It can take up to 11 minutes for Loop to collect both CGM and Pump Data needed t
 
 **4. RileyLink not responding**
 
-If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding.  If you reset the RileyLink be sure to run a Pump Tune when it is back on to initiate communications.
+If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding ([more info on RileyLink lights](https://github.com/ps2/rileylink#led-lights)).  If you reset the RileyLink be sure to run a Pump Tune when it is back on to initiate communications. 
 
 [Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
 

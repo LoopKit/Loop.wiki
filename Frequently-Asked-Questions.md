@@ -23,7 +23,7 @@ When Loop calculates a recommended change it will show up in the recommendation 
 
 ### What is sensor state? 
 
-This is the state of your CGM sensor (Dexcom). Feel free to add those codes and reasons here in the Wiki as you come across them.
+This is the state of your CGM sensor (Dexcom). For Loop versions 0.9 or older, these are listed in code format. In versions 0.10 or newer the state is self explanatory. This Q/A should be removed once we are to version 0.12 or so. Those 0.9 and older codes are as follows:
 * 01 - Change sensor now
 * 02 - In 2 hour warmup
 * 04 - Enter BG Now after a warmup

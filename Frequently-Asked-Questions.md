@@ -48,14 +48,14 @@ No.  You can install apps you build on your own device without a paid account. H
 3. Make sure you are not in the middle of a Square or Dual Wave bolus that you have entered manually into your pump.
 4. Check your battery. If it is showing 25% or less you may want to try a new one. Intermittent comms issues may be preventing the temp basal from being set.
 
+### Does loop work in mmoL as well as mg/dl?
+
+Loop uses your preferred unit as set up in Apple Health. Open the Health app on your iOS device. Find Blood Glucose, then unit. You can switch this to your preference (regardless of the format used by the device that is sending BG to your phone). Once that is done make sure to have your Loop Target Range set to your targets in mmoL. If you were previously using mg/dl, go into Target Range under your Settings (in Loop) and delete them. Go out and then back in again and it will allow you to add your ranges as mmoL.
+
 ### My Loop is reporting that it hasn't run in a while what could be wrong?
 
 There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
 
-### Does loop work in mmoL as well as mg/dl?
-
-
-Loop uses your preferred unit as set up in Apple Health. Open the Health app on your iOS device. Find Blood Glucose, then unit. You can switch this to your preference (regardless of the format used by the device that is sending BG to your phone). Once that is done make sure to have your Loop Target Range set to your targets in mmoL. If you were previously using mg/dl, go into Target Range under your Settings (in Loop) and delete them. Go out and then back in again and it will allow you to add your ranges as mmoL.
 
 **1. Bluetooth Communications Issues**
 

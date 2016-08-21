@@ -52,6 +52,11 @@ No.  You can install apps you build on your own device without a paid account. H
 
 There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
 
+### Does loop work in mmoL as well as mg/dl?
+
+
+Loop uses your preferred unit as set up in Apple Health. Open the Health app on your iOS device. Find Blood Glucose, then unit. You can switch this to your preference (regardless of the format used by the device that is sending BG to your phone). Once that is done make sure to have your Loop Target Range set to your targets in mmoL. If you were previously using mg/dl, go into Target Range under your Settings (in Loop) and delete them. Go out and then back in again and it will allow you to add your ranges as mmoL.
+
 **1. Bluetooth Communications Issues**
 
 Bluetooth issues are pretty hard to recognize as the application will look like it's working properly.  One way of testing is to use the RileyLink Configuration and Run a Tune.

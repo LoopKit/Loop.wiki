@@ -136,5 +136,6 @@ Carbs are read/write from Carbs in HealthKit. You can use a different app such a
 
 Currently (8/24/2016) Loop calculates IOB (insulin-on-board) from the pump's reservoir units remaining. Medtronic pumps continue to deliver insulin when the reservoir units remaining = 0.  A safety margin of >10u remain, but loop cannot calculate those units.  Until a solution is finalized, proper IOB calculation will require that you change your insulin cartridges on or before reaching 0 units.
 
-### Bolusing
+### Bolusing and Priming
 
+Primes are detected by the speed of reservoir drop (>2U/hour). If a short prime is incorrectly determined to be a bolus, then the top reservoir entry (pre-prime) can be deleted in standard fashion either by tapping Edit or swiping.

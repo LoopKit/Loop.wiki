@@ -39,7 +39,7 @@ This is the state of your CGM sensor (Dexcom). For Loop versions 0.9 or older, t
 For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. 
 ### Does Loop pull or use settings (basal profile, ISF, insulin-to-carb ratios) from the pump?
 
-Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, for Loop to make correct calculations, your pump settings need to match the settings entered in Loop.
+Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, users should make sure pump settings match the settings entered in Loop.
 
 ### What is Amplitude? How can I find out more?
 

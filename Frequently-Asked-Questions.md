@@ -37,6 +37,9 @@ This is the state of your CGM sensor (Dexcom). For Loop versions 0.9 or older, t
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 
 For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. 
+### Does Loop pull or use settings (basal profile, ISF, insulin-to-carb ratios) from the pump?
+
+Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, for Loop to make correct calculations, your pump settings need to match the settings entered in Loop.
 
 ### What is Amplitude? How can I find out more?
 
@@ -126,3 +129,12 @@ A heavy press on the BG screen on your Apple Watch will allow you to enter a bol
 ### Carb Entry from other Apps
 
 Carbs are read/write from Carbs in HealthKit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.
+
+#Tips for Using Loop
+
+### IOB calculations
+
+Currently (8/24/2016) Loop calculates IOB (insulin-on-board) from the pump's reservoir units remaining.  For Loop to know when to set proper temp basals, your pump's basal profile must match the profile entered in Loop.  Also, Medtronic pumps continue to deliver insulin when the reservoir units remaining = 0.  A safety margin of >10u remain, but loop cannot calculate those units.  Until a solution is finalized, proper IOB calculation will require that you change your insulin cartridges on or before reaching 0 units.
+
+### Bolusing
+

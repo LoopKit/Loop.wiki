@@ -134,7 +134,7 @@ Carbs are read/write from Carbs in HealthKit. You can use a different app such a
 
 ### IOB calculations
 
-Currently (8/24/2016) Loop calculates IOB (insulin-on-board) from the pump's reservoir units remaining.  For Loop to know when to set proper temp basals, your pump's basal profile must match the profile entered in Loop.  Also, Medtronic pumps continue to deliver insulin when the reservoir units remaining = 0.  A safety margin of >10u remain, but loop cannot calculate those units.  Until a solution is finalized, proper IOB calculation will require that you change your insulin cartridges on or before reaching 0 units.
+Currently (8/24/2016) Loop calculates IOB (insulin-on-board) from the pump's reservoir units remaining. Medtronic pumps continue to deliver insulin when the reservoir units remaining = 0.  A safety margin of >10u remain, but loop cannot calculate those units.  Until a solution is finalized, proper IOB calculation will require that you change your insulin cartridges on or before reaching 0 units.
 
 ### Bolusing
 

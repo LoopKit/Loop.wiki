@@ -115,8 +115,8 @@ Decided to eat at a different time than you thought when you pre-entered your ca
 
 If you receive a Bolus failure as an iOS push notification you can swipe the notification to retry your bolus right from the notification screen.
 
-### Recommended Bolus Enact 
-You can press on a recommended bolus to enact it immediately. Helpful if you are open looping.
+### Recommended Basal Enact 
+You can press on a recommended basal to enact it immediately. Helpful if you are open looping.
 
 ### Have more than one RileyLink? 
 

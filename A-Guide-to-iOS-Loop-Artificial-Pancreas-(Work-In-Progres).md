@@ -2,6 +2,6 @@ The link below is to an iOS-Loop Guide.  It is in Google docs format so that it 
 
 [A Guide to iOS-Loop Artificial Pancreas](https://drive.google.com/open?id=10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto)
 
-Note: To Automatically Generate Heading Numbers I use a Google Docs Addon called Table of Contents by (LumApps).
+Note: To Automatically Generate Heading Numbers please Google Docs Add-on called "Table of Contents" by (LumApps).
 
 [Add-ons] > [Get-add-ons…] > Search for "Table of Contents" (by LumApps)

@@ -43,7 +43,7 @@ Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insu
 
 ### What is Amplitude? How can I find out more?
 
-It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that some users have used to track things like how often they open the app, where they tap and click along the way. This is not required unless you'd like to keep track of that type of data.
+It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that some users have used to track things like how often the loop completes successfully, how often reservoir and battery changes occur, how often the app is launched, and more. This is not required unless you'd like to keep track of that type of data.
 
 ### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
 No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
@@ -124,18 +124,18 @@ You can go in and edit the name of your RL by clicking on the name. Be sure to w
 
 ### Enter Carbs and Bolus on Apple Watch
 
-A heavy press on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
+A force touch on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
 
 ### Carb Entry from other Apps
 
 Carbs are read/write from Carbs in HealthKit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.
 
-#Tips for Using Loop
+#Safety Tips for Using Loop
 
-### IOB calculations
+### Empty Reservoir
 
-Currently (8/24/2016) Loop calculates IOB (insulin-on-board) from the pump's reservoir units remaining. Medtronic pumps continue to deliver insulin when the reservoir units remaining = 0.  A safety margin of >10u remain, but loop cannot calculate those units.  Until a solution is finalized, proper IOB calculation will require that you change your insulin cartridges on or before reaching 0 units.
+Loop will always attempt to calculate Insulin Effect and IOB (insulin-on-board) from the pump's reservoir units remaining. If the reservoir data is sparse, or if the reservoir reaches 0, it will fall back to using the pump's event history. It is still recommended that you change your insulin cartridges on or before reaching 0 units.
 
 ### Bolusing and Priming
 
-Primes are detected by the speed of reservoir drop (>2U/hour). If a short prime is incorrectly determined to be a bolus, then the top reservoir entry (pre-prime) can be deleted in standard fashion either by tapping Edit or swiping.
+Primes are differentiated from boluses by the speed of reservoir drop (>6.5 U/hour). For additional safety, pump event history is used for Insulin Effect and IOB calculation for a period of time (the Insulin Action Duration) after a rewind. If after that time any primes are visualized as boluses, reservoir entries (pre-prime) can be deleted by tapping Edit or swiping left in the Insulin History table.

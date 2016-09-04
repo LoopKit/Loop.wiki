@@ -1,4 +1,4 @@
-The link below is to an iOS-Loop Guide.  It is in Google docs format so that it can be edited in a traditional document workflow allowing for an Auto referenced Table of Contents, Embedded Images, Simple Link editing.  This document is freely editable by anyone please help contribute where you can. 
+The link below is to an iOS-Loop Guide.  It is in Google docs format so that it can be edited in a traditional document workflow allowing for an Auto referenced Table of Contents, Embedded Images, Simple Link editing, and direct export to PDF.  This document is freely editable by anyone please help contribute where you can. 
 
 [![LoopGuide](https://github.com/jlucasvt/Loop/blob/master/Documentation/iOS-LoopGuide/LoopGuideCover.png)](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf)
 

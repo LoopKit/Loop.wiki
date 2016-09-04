@@ -9,7 +9,6 @@ You might open this app a lot. Make it the most personal app on your iPhone by c
 
 To make it easy to generate the correct sizes of icons you can use a site like [appicon.build](http://www.appicon.build) and just drag and drop your source image. It will email you a zip file and you can just replace the entire **AppIcon.appiconset** folder under Assets.xcassets
 
-
 [![Changing the app icon](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20app%20icon.png?raw=true)](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20app%20icon.png)
 
 Below are some example icons from other Loop users:
@@ -23,3 +22,5 @@ Below are some example icons from other Loop users:
 1. Open `Info.plist`
 2. Find `Bundle display name` in the first column (or `CFBundleDisplayName`)
 3. Change the `Value` from "Loop" to your custom app name
+
+[![Changing the display name](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20display%20name.png?raw=true)](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20display%20name.png)

@@ -2,7 +2,7 @@ With [Nightscout](https://github.com/nightscout/cgm-remote-monitor) integration,
 
 ### Nightscout configuration
 
- * You must be running the dev branch of Nightscout
+ * You must be running the [dev branch of Nightscout](https://github.com/nightscout/cgm-remote-monitor/tree/dev)
  * Loop does not upload BG data; you should configure the bridge plugin if you are using share.
  * Configure the following variables:
 

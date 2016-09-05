@@ -12,7 +12,7 @@ With [Nightscout](https://github.com/nightscout/cgm-remote-monitor) integration,
 | SHOW_PLUGINS          | Add `loop pump`                          |
 | DEVICESTATUS_ADVANCED | Set to `true`                            |
 | SHOW_FORECAST         | Set to `loop ar2`                        |
-| PUMP_FIELDS           | Set to ``reservoir battery clock status` |
+| PUMP_FIELDS           | Set to `reservoir battery clock status`  |
 
 ### Loop Configuration
 

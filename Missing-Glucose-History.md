@@ -5,9 +5,11 @@ If you are not seeing glucose history data you may need to approve Loop Read/Wri
 ***
 ## Solution:
 Navigate to:
+
 iOS Settings > Privacy > Health > Loop > [Allow Loop to Write Data and Read Data] from Glucose and Carbohydrates
 
-Also 
-OS Settings > Privacy > Health > Dexcom > [Allow Dexcom to Write and Read Data] from Glucose
+Also make sure that Dexcom Healthkit settings are enabled
+
+iOS Settings > Privacy > Health > Dexcom > [Allow Dexcom to Write and Read Data] from Glucose
 
 ![HealthKitSettings](https://github.com/jlucasvt/Loop/blob/master/Documentation/HealthKitSettings.jpg)

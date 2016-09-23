@@ -2,7 +2,7 @@
 If you are not seeing glucose history data you may need to approve Loop Read/Write access to HealthKit data.
 
 ![MissingGlucoseHistory](https://github.com/jlucasvt/Loop/blob/master/Documentation/MissingGlucoseHistory.jpg)
-***
+
 ## Solution:
 Navigate to:
 

@@ -13,10 +13,8 @@ To make it easy to generate the correct sizes of icons you can use a site like [
 
 Below are some example icons from other Loop users:
 
-[![Icon by Chris Hannemann](https://github.com/loudnate/Loop/blob/master/Documentation/User Icons/LoopingPump.png?raw=true)](https://github.com/loudnate/Loop/blob/master/Documentation/User Icons/LoopingPump.png)
-[![Icon by Nate Racklyeft](https://github.com/loudnate/Loop/blob/naterade/Loop/Assets.xcassets/AppIcon.appiconset/76%402x.png?raw=true)](https://github.com/loudnate/Loop/blob/naterade/Loop/Assets.xcassets/AppIcon.appiconset/76%402x.png)
-[![Icon by Jeremy M Lucas](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/LoopBlueDrip.png?raw=true)](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/LoopBlueDrip.png)
-[![Icon by Nate Racklyeft](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png?raw=true)](https://github.com/loudnate/Loop/blob/naterade/WatchApp/Assets.xcassets/AppIcon.appiconset/watch-86%402x.png)
+[![Icon by Chris Hannemann](https://github.com/loudnate/Loop/blob/master/Documentation/User Icons/LoopingPump.png?raw=true)](https://github.com/loudnate/Loop/blob/master/Documentation/User Icons/LoopingPump.png)[![Icon by Jeremy M Lucas](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/LoopBlueDrip.png?raw=true)](https://github.com/jlucasvt/Loop/blob/master/Documentation/User%20Icons/LoopBlueDrip.png)
+
 
 ## Changing the app name
 1. Open `Info.plist`

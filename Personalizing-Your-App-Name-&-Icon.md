@@ -17,8 +17,7 @@ Below are some example icons from other Loop users:
 
 
 ## Changing the app name
-1. Open `Info.plist`
-2. Find `Bundle display name` in the first column (or `CFBundleDisplayName`)
-3. Change the `Value` from "Loop" to your custom app name
+1. Open `Loop.xconfig`
+2. Find `MAIN_APP_BUNDLE_IDENTIFIER`
+3. Change the `Value` from "com.loudnate" to your custom app name. Such as com.yourname
 
-[![Changing the display name](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20display%20name.png?raw=true)](https://github.com/loudnate/Loop/blob/master/Documentation/Changing%20the%20display%20name.png)

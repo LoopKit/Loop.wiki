@@ -18,3 +18,5 @@ With [Nightscout](https://github.com/nightscout/cgm-remote-monitor) integration,
 
 * Configure the Nightscout service in settings with your Site URL and API Secret
 * Set Preferred Data Source in settings to `Event History`
+
+If you are curious how much data looping uses with Nightscout integration, a full month of looping under Azure's free hosting plan was approximately 1.4 GB of the 5 GB included in the monthly plan.  This included frequent use of the Nightscout iPhone app to remotely follow a t1d teenager.  So, looping with Nightscout integration should safely still remain under the free data quotas even with frequent use. 

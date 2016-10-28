@@ -1,6 +1,6 @@
 ### Does Loop require the same pump firmware versions that are needed for OpenAPS-based systems? 
 
-Only a subset of older MM pumps support remote insulin dosing commands. For more details see [https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md](https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/hardware.md) 
+Yes. Only a subset of older MM pumps support remote insulin dosing commands. For more details [see this list in the OpenAPS documentation](http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-0/hardware/hardware.html) 
 
 ### Can I open loop, i.e. can I watch recommendations and act on them by hand if I'd like? 
 

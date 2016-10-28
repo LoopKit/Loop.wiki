@@ -1,5 +1,11 @@
 Some users have asked how they might go about making customizations to the code to make things work better for them. Here are a couple of examples.
 
+## I want to be able to bolus despite being below the bottom of my target range
+
+For safety, Loop does not allow you to bolus when you BG is currently below the bottom of your target range. Some people however have expressed interest in bolusing ahead of a meal even if they are below that range. There is an  where a solution might be in the works, but you can also use this example code modification if you'd like to set different minimum BG where a bolus is allowed.
+
+Example code - coming soon!
+
 ## I want the graphs to go father back in time
 
 In this case you would want to locate the code where the history is set and modify it to show father back in time or less into the future (or both). Head over to Loop/Loop/View Controllers/StatusTableViewController.swift and take a look at line 142. 

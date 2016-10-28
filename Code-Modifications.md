@@ -7,13 +7,17 @@ In this case you would want to locate the code where the history is set and modi
 This keeps track of how many hours to display in total and how far into the future to display on your graphs. For total hours it does a calculation (in line 141) based upon your screen size and how granular to display between each segment. For how far forward to display, it currently uses your Insulin Action Duration setting to determine this (and if that number is missing for some reason it defaults to 4 hours). Here are a couple of ways you could modify like 142.
 
 Old 142:
+
 let historyHours = totalHours - (dataManager.insulinActionDuration ?? TimeInterval(hours: 4)).hours
 
 I want double the amount of total hours shown: 
+
 let historyHours = (totalHours * 2) - (dataManager.insulinActionDuration ?? TimeInterval(hours: 4)).hours
 
 I only want 1/2 of my Insulin Action Duration to show in the future:
+
 let historyHours = totalHours - ((dataManager.insulinActionDuration / 2) ?? TimeInterval(hours: 4)).hours
 
 I want 2.5 x the total time and only 2 hours forward within that:
+
 let historyHours = (totalHours * 2.5) - (TimeInterval(hours: 2)).hours

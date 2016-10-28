@@ -4,7 +4,7 @@ Some users have asked how they might go about making customizations to the code 
 
 In this case you would want to locate the code where the history is set and modify it to go father back in time or less into the future (or both). Head over to Loop/Loop/View Controllers/StatusTableViewController.swift and take a look at line 142. 
 
-This keeps track of how many hours to display in total and how far into the future to display on your graphs. For total hours it does a calculation (in line 141) based upon your screen size and how granular to display between each segment. For how far forward to display, it currently uses your Insulin Action Duration setting to determine this (and if that number is missing for some reason it defaults to 4 hours. Here are a couple of ways you could modify like 142.
+This keeps track of how many hours to display in total and how far into the future to display on your graphs. For total hours it does a calculation (in line 141) based upon your screen size and how granular to display between each segment. For how far forward to display, it currently uses your Insulin Action Duration setting to determine this (and if that number is missing for some reason it defaults to 4 hours). Here are a couple of ways you could modify like 142.
 
 Old 142:
 let historyHours = totalHours - (dataManager.insulinActionDuration ?? TimeInterval(hours: 4)).hours

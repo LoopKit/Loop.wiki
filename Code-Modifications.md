@@ -10,7 +10,7 @@ In this case you would want to locate the code where we are recommending a bolus
             return 0
         }
 
-If you were using mg/dl then you could change this to a number you feel comfortable with a bolus being recommended. For example if you wanted to use 75, you could modify the code as follows
+You could change this to a number you feel comfortable with a bolus being recommended. For example if you wanted to use 75 (note, in this case you can enter as mg/dl even if you use mmol as mg/dl is the default in the code), you could modify the code as follows:
 
         guard minGlucose.quantity.doubleValue(for: glucoseTargetRange.unit) >= 75 else {
             return 0

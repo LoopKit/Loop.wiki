@@ -89,8 +89,7 @@ Looping uses batteries (especially in older x22 pumps).  This is because we are 
 
 ### If you click on the charts you can drill down to more detail. 
 
-Examples: Tap on BG opens Dexcom app, 
-Tap on COB to edit past carb entries
+Examples: Tap on BG opens more details around predicted glucose and the retrospective correction. Tap on Active Carb graph to view and edit past carb entries. Tap on insulin delivery or active insulin to view entries received from your pump today.
 
 ### Carb entries can be edited. 
 

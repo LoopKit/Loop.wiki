@@ -2,7 +2,7 @@ Some users have asked how they might go about making customizations to the code 
 
 ## I want to be able to bolus despite being below the bottom of my target range
 
-For safety, Loop does not allow you to bolus when you BG is currently below the bottom of your target range. Some people however have expressed interest in bolusing ahead of a meal even if they are below that range. There is an  where a solution might be in the works, but you can also use this example code modification if you'd like to set different minimum BG where a bolus is allowed.
+For safety, Loop does not allow you to bolus when you BG is currently below the bottom of your target range. Some people however have expressed interest in bolusing ahead of a meal even if they are below that range.
 
 In this case you would want to locate the code where we are recommending a bolus to see what cases the code may choose not to recommend a bolus. Head over to Loop/Managers/DoseMath.swift and take a look in the function recommendBolusFromPredictedGlucose at line 163. You can see the code is moving forward with a recommendation if your BG is at or above the bottom of your range.
 

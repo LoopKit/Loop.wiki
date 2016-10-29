@@ -36,7 +36,8 @@ This is the state of your CGM sensor (Dexcom). For Loop versions 0.9 or older, t
 
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 
-For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. 
+For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. If you want to learn how to customize code, you could change this setting by [following the instructions here](https://github.com/LoopKit/Loop/wiki/Code-Modifications#i-want-to-be-able-to-bolus-despite-being-below-the-bottom-of-my-target-range).
+
 ### Does Loop pull or use settings (basal profile, ISF, insulin-to-carb ratios) from the pump?
 
 Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, users should make sure pump settings match the settings entered in Loop.

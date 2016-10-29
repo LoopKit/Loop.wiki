@@ -14,13 +14,6 @@ No. The functionality needed to communicate with your pump and CGM are embedded 
 
 You need to make sure that your BG values make it into Apple's HealthKit. Dexcom G5 users will want to run the Dexcom G5 App along with Loop. Turn on Health connection inside the settings of your G5 app. The [Dexcom Share approach](http://www.nightscout.info/wiki/welcome/nightscout-with-ios-and-dexcom-share/nightscout-bridge-for-dexcom-g5) can be used to get your BG into Nightscout.
 
-### What does each of the graphs mean?
-
-* Blue = your BG values. The background box is your target range.
-* Orange = Net insulin on board (above or below your normal basal rates)
-* Green = Insulin delivery rate as set each 5 minute window. Note, sometimes you may see them bounce slightly above and below zero (on x23 pumps). This has to do with the MySentry readings not having a 1/40 unit precision. Sometimes you may get the same reading in a 5 minute window which implies below or above normal expectation. It's still delivering as per your Basal schedule.
-* Yellow = Carbs on board.
-
 ### Why do I often see no recommended basal. Is it working? 
 
 When Loop calculates a recommended change it will show up in the recommendation row. If you are running a closed loop the recommendation will disappear as soon as it is sent to the pump. So it may only be visible for a minute or two.

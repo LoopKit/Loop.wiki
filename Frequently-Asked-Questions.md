@@ -44,6 +44,10 @@ No.  You can install apps you build on your own device without a paid account. H
 
 Loop uses your preferred unit as set up in Apple Health. Open the Health app on your iOS device. Find Blood Glucose, then unit. You can switch this to your preference (regardless of the format used by the device that is sending BG to your phone). Once that is done make sure to have your Loop Target Range set to your targets in mmoL. If you were previously using mg/dl, go into Target Range under your Settings (in Loop) and delete them. Go out and then back in again and it will allow you to add your ranges as mmoL.
 
+### What is the yellow exclamation point that sometimes appears next to my BG value in Loop?
+
+If you see this it means that you Dexcom is indicating that it needs attention. This could mean one of a few things including a request to calibrate. You can click on the BG value in Loop and it will open the Dexcom app. Once there you will be able to see what the alert is for specifically.
+
 ### My Loop is reporting that it hasn't run in a while what could be wrong?
 
 There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.

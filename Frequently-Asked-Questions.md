@@ -18,15 +18,6 @@ You need to make sure that your BG values make it into Apple's HealthKit. Dexcom
 
 When Loop calculates a recommended change it will show up in the recommendation row. If you are running a closed loop the recommendation will disappear as soon as it is sent to the pump. So it may only be visible for a minute or two.
 
-### What is sensor state? 
-
-This is the state of your CGM sensor (Dexcom). For Loop versions 0.9 or older, these are listed in code format. In versions 0.10 or newer the state is self explanatory. This Q/A should be removed once we are to version 0.12 or so. Those 0.9 and older codes are as follows:
-* 01 - Change sensor now
-* 02 - In 2 hour warmup
-* 04 - Enter BG Now after a warmup
-* 06 - All is well
-* 07 - Calibration requested
-
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 
 For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. If you want to learn how to customize code, you could change this setting by [following the instructions here](https://github.com/LoopKit/Loop/wiki/Code-Modifications#i-want-to-be-able-to-bolus-despite-being-below-the-bottom-of-my-target-range).

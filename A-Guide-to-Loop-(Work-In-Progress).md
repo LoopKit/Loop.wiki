@@ -1,6 +1,6 @@
 The link below is to a Loop guide.  The guide is managed in Google docs format and is freely editable by all, please help contribute where you can. 
 
-[Download the PDF](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf)
+[Download the PDF (may take a few seconds to live render document from Google)](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf)
 
 [![LoopGuide](https://github.com/jlucasvt/Loop/blob/master/Documentation/iOS-LoopGuide/LoopGuideCover.png)](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf)
 

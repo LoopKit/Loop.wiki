@@ -1,8 +1,8 @@
-The link below is to an iOS-Loop Guide.  The guide is managed in Google docs format and is freely editable by all, please help contribute where you can. 
+The link below is to a Loop guide.  The guide is managed in Google docs format and is freely editable by all, please help contribute where you can. 
 
 [![LoopGuide](https://github.com/jlucasvt/Loop/blob/master/Documentation/iOS-LoopGuide/LoopGuideCover.png)](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf)
 
-[Editable Google Doc Link: A Guide to iOS-Loop Artificial Pancreas](https://drive.google.com/open?id=10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto)
+[Editable Google Doc Link: A Guide to Loop APS](https://drive.google.com/open?id=10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto)
 
 Note to Editors: To Automatically Generate Heading Numbers use Google Docs Add-on called "Table of Contents" by (LumApps).
 

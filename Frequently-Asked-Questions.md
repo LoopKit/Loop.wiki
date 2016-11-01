@@ -1,7 +1,3 @@
-### Does Loop require the same pump firmware versions that are needed for OpenAPS-based systems? 
-
-Yes. Only a subset of older MM pumps support remote insulin dosing commands. For more details [see this list in the OpenAPS documentation](http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-0/hardware/hardware.html) 
-
 ### Can I open loop, i.e. can I watch recommendations and act on them by hand if I'd like? 
 
 Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
@@ -12,11 +8,11 @@ No. The functionality needed to communicate with your pump and CGM are embedded 
 
 ### If I am a G5 user, do I need the Dexcom G5 iOS app to run Loop? 
 
-You need to make sure that your BG values make it into Apple's HealthKit. Dexcom G5 users will want to run the Dexcom G5 App along with Loop. Turn on Health connection inside the settings of your G5 app. The [Dexcom Share approach](http://www.nightscout.info/wiki/welcome/nightscout-with-ios-and-dexcom-share/nightscout-bridge-for-dexcom-g5) can be used to get your BG into Nightscout.
+Dexcom G5 users will want to run the Dexcom G5 App along with Loop.
 
 ### Why do I often see no recommended basal. Is it working? 
 
-When Loop calculates a recommended change it will show up in the recommendation row. If you are running a closed loop the recommendation will disappear as soon as it is sent to the pump. So it may only be visible for a minute or two.
+When Loop calculates a recommended temp basal change, and the `Closed Loop` is enabled, it will try to enact that change automatically.  If `Closed Loop` turned off or if Loop has trouble enacting the change, the recommendation will show up in the recommendation row.
 
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 

@@ -1,6 +1,6 @@
 ### Can I open loop, i.e. can I watch recommendations and act on them by hand if I'd like? 
 
-Yes. Simply leave the Closed Loop turned off in your settings and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
+Yes. Simply leave the `Closed Loop` setting turned off and you will see recommendations. You can tap the recommendations provided in Loop to enact the recommended temp basal.
 
 ### Do I need the RileyLink iOS app to run Loop? 
 
@@ -12,7 +12,7 @@ Dexcom G5 users will want to run the Dexcom G5 App along with Loop.
 
 ### Why do I often see no recommended basal. Is it working? 
 
-When Loop calculates a recommended temp basal change, and the `Closed Loop` is enabled, it will try to enact that change automatically.  If `Closed Loop` turned off or if Loop has trouble enacting the change, the recommendation will show up in the recommendation row.
+When Loop calculates a recommended temp basal change, and the `Closed Loop` setting is enabled, it will try to enact that change automatically.  If `Closed Loop` is turned off or if Loop has trouble enacting the change, the recommendation will show up in the recommendation row.
 
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 

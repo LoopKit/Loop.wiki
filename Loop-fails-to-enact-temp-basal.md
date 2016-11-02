@@ -1,7 +1,7 @@
 There are several possible causes for this:
 
 * Your max basal setting on your pump is lower than the max basal setting in Loop.  
-* Your temp basal is set to % on the pump.  Change it to units/hour.
+* Your temp basal type is set to % on the pump.  Change it to units/hour.
 * Your pump is suspended.
 * Your pump battery is low.
 * Your RileyLink battery is not securely plugged in.

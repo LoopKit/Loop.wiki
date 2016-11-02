@@ -1,0 +1,1 @@
+If your Loop app fails to open, your app has expired.  You likely exceeded the 7-day maximum signing time of the free Developer Account.  You will need to re-sign and reinstall your app.

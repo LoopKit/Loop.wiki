@@ -14,4 +14,4 @@ As with all things diabetes, please make the change to closed-looping slowly and
 
 
 
-If you are using the DEV BRANCH of Loop 1.1 and have Nightscout integration, you will likely need to update your dev branch of Nightscout as well.
+If you are using the DEV BRANCH of Loop 1.1 and have Nightscout integration, you will likely need to update your dev branch of Nightscout as well.  On your Nightscout settings pane, it should say something like 0.9.1-dev-20161023 or more recent.

@@ -11,3 +11,7 @@ As with all things diabetes, please make the change to closed-looping slowly and
 
 
 *****IF YOU ARE USING XCODE 8.1....you must use the DEV BRANCH of Loop. ***** 
+
+
+
+If you are using the DEV BRANCH of Loop 1.1 and have Nightscout integration, you will likely need to update your dev branch of Nightscout as well.

@@ -7,6 +7,7 @@ If you aren't, you will need to follow these directions to update your site.
 Copy, paste, and goto the following link [replace "yourgithubname" with your actual GitHub user name]
 `https://github.com/yourgithubname/cgm-remote-monitor/compare/dev...nightscout:dev`
 
+
 ![](https://github.com/Kdisimone/Loop/blob/master/compare.jpg)
 
 Then click the big green "create pull request" button.  Another screen will appear to create the pull request, and then you can "Merge" the update.

@@ -22,6 +22,6 @@ Once you finish, confirm that your site is running the new dev branch update by 
 
 ![](https://github.com/Kdisimone/Loop/blob/master/deploy.jpg)
 
-Note:  The IOB, COB, and Basal pills will pull data from your Loop (they may have a slight delay).  You will want to enter in your regularly scheduled basal program into the NS profile editor so that you can better visualize the increase/decreased temp basal settings Loop is setting.  You can turn on/off pills and such from the NS settings screen on the website.
+Note:  The IOB, COB, and Basal pills will pull data from your Loop (they may have a slight delay, so the numbers may not exactly match across all devices/pills).  You will want to enter in your regularly scheduled basal program into the NS profile editor so that you can better visualize the increase/decreased temp basal settings Loop is setting.  You can turn on/off pills and such from the NS settings screen on the website.
 
 ![](https://github.com/Kdisimone/Loop/blob/master/loop.jpg)

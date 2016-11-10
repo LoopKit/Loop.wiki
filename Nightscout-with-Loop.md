@@ -12,7 +12,7 @@ Copy, paste, and goto the following link [replace "yourgithubname" with your act
 
 Then click the big green "create pull request" button.  Another screen will appear to create the pull request, and then you can "Merge" the update.
 
-You will also need to add some settings to your Nightscout application specific to Loop.  Go into your Azure (or Heroku) portal and edit/add the highlighted yellow lines (these can appear in either the App Settings or Connection Strings...either will work).
+You will also need to add some settings to your Nightscout application specific to Loop.  Go into your Azure (or Heroku) portal and edit/add the highlighted yellow lines (these can appear in either the App Settings or Connection Strings...either will work).  You may also wish to add `IOB COB BASAL` to your ENABLE line.  They are not required to have Loop integration, but they are useful pills.
 
 ![](https://github.com/Kdisimone/Loop/blob/master/appsettings.jpg)
 
@@ -22,6 +22,6 @@ Once you finish, confirm that your site is running the new dev branch update by 
 
 ![](https://github.com/Kdisimone/Loop/blob/master/deploy.jpg)
 
-A short note about NS site's pills:  The IOB, COB, and BASAL pills (aka little information boxes) are pulling information from loop and show data from your profile when there is no loop information available.  Information about current Loop IOB, COB, and temp basal settings will be found by hovering or clicking on the Loop pill itself.  You will want to enter in your regularly scheduled basal program into the NS profile editor so that you can better visualize the increase/decreased temp basal settings Loop is setting.
+Note:  The IOB, COB, and Basal pills will pull data from your Loop (they may have a slight delay).  You will want to enter in your regularly scheduled basal program into the NS profile editor so that you can better visualize the increase/decreased temp basal settings Loop is setting.  You can turn on/off pills and such from the NS settings screen on the website.
 
 ![](https://github.com/Kdisimone/Loop/blob/master/loop.jpg)

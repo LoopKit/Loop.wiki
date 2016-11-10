@@ -5,7 +5,7 @@ If you are new to Loop, chances are good that you will need to update your Night
 If you aren't, you will need to follow these directions to update your site.
 
 Go to the following link [replace "yourgithubname" with your actual GitHub user name]
-https://github.com/yourgithubname/cgm-remote-monitor/compare/dev...nightscout:dev
+`https://github.com/yourgithubname/cgm-remote-monitor/compare/dev...nightscout:dev`
 
 ![](https://github.com/Kdisimone/Loop/blob/master/compare.jpg)
 

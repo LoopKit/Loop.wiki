@@ -23,3 +23,5 @@ Once you finish, confirm that your site is running the new dev branch update by 
 ![](https://github.com/Kdisimone/Loop/blob/master/deploy.jpg)
 
 A short note about NS site's pills:  The IOB, COB, and BASAL pills (aka little information boxes) are pulling from settings in your NS profile editor.  They are NOT pulling or presenting current information from Loop, therefore many Loop users click those pills off in the NS settings.  Information about current Loop IOB, COB, and temp basal settings will be found by hovering or clicking on the Loop pill itself.  You will probably want to enter in your regularly scheduled basal program into the NS profile editor so that you can better visualize the increase/decreased temp basal settings Loop is setting.
+
+![](https://github.com/Kdisimone/Loop/blob/master/loop-pill.jpg)

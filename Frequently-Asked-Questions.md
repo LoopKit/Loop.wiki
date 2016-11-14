@@ -29,6 +29,10 @@ It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that s
 ### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
 No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
 
+### Is it really necessary to have a Mac for developing the Loop app?
+
+No, you can also try to run IOS on a virtual machine like VMWare. You can find a guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/). After installing just update the software, install XCode and follow the wiki. If you have problems connecting your Iphone to the VM it may be helpful to edit the virtual machine settings from USB 3.0 to USB 2.0.
+
 ### My pump is having trouble receiving temp basal from Loop.
 
 1. You must use Insulin Rate (not % of Basal) in order to be able to Loop. To set this on your MM pump, go to Basal -> Basal Setup -> Temp Basal Type -> Insulin Rate (U/H) 
@@ -109,10 +113,6 @@ You can go in and edit the name of your RL by clicking on the name. Be sure to w
 ### Enter Carbs and Bolus on Apple Watch
 
 A force touch on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
-
-### Is it really necessary to have a Mac for developing the Loop app?
-
-No, you can also try to run IOS on a virtual machine like VMWare. You can find a guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/). After installing just update the software, install XCode and follow the wiki. If you have problems connecting your Iphone to the VM it may be helpful to edit the virtual machine settings from USB 3.0 to USB 2.0.
 
 ### Carb Entry from other Apps
 

@@ -110,6 +110,10 @@ You can go in and edit the name of your RL by clicking on the name. Be sure to w
 
 A force touch on the BG screen on your Apple Watch will allow you to enter a bolus or carbs from your wrist.
 
+### Is it really necessary to have a Mac for developing the Loop app?
+
+No, you can also try to run IOS on a virtual machine like VMWare. You can find a guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/). After installing just update the software, install XCode and follow the wiki. If you have problems connecting your Iphone to the VM it may be helpful to edit the virtual machine settings from USB 3.0 to USB 2.0.
+
 ### Carb Entry from other Apps
 
 Carbs are read/write from Carbs in HealthKit. You can use a different app such as myfitnesspal to enter your meals and carbs. They will carry over into Loop automagically. Note, if using a 3rd party to write carbs you will not be able to edit them from within Loop to make subsequent edits.

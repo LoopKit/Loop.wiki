@@ -18,7 +18,7 @@ You will also need to add some settings to your Nightscout application specific 
 
 You do not need to erase prior entries you may have had in those lines (such as IOB or COB on the ENABLE line, or AR2 on the SHOW_FORECAST line).  Don't forget to SAVE the changes.
 
-Once you finish, confirm that your site is running the new dev branch update by going back to your NS site setting and checking the version number, like you did in the first step.  IF that is not displaying 0.9.1-dev-20161023, you will need to go into your deployment options and disconnect your deployment.  Choose the dev branch to deploy from and redeploy.
+Once you finish, confirm that your site is running the new dev branch update by going back to your NS site setting and checking the version number, like you did in the first step.  IF that is not displaying 0.9.1-dev-20161023 (or newer), you will need to go into your deployment options and disconnect your deployment.  Choose the dev branch to deploy from and redeploy.
 
 ![](https://github.com/Kdisimone/Loop/blob/master/deploy.jpg)
 

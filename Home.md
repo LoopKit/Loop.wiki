@@ -10,7 +10,7 @@ As with all things diabetes, please make the change to closed-looping slowly and
 
 
 
-*****Version 1.1.1 of Loop has been released***** 
+*****Version 1.1.2 of Loop has been released***** 
 
 
 

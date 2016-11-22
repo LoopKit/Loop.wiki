@@ -16,7 +16,7 @@ If you are initially starting the Loop app, wait about 15-30 minutes for the Loo
 
 # Check your Loop
 * Check that your Loop is set to "closed loop" on the settings
-* Check that your CGM data is updating...if the CGM reading has a yellow alert showing, loop will stay grey
+* **Check that your CGM data is updating...if the CGM reading has a yellow alert showing, loop will stay grey**
 * Check that you don't have another Loop app running at the same time on same iPhone (for users who install multiple Loop apps)
 
 If all of those things are set correctly and your loop is still not working, try closing the Loop app and restarting.  Finally, if that does not correct the problem, restart the iPhone.

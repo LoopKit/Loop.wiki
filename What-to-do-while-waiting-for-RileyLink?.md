@@ -16,5 +16,6 @@ If you're really dying to do something while RileyLink ships:
 12. Fill in the pump settings in your Loop app.
 13. Set up a Nightscout site (optional)
 14. Update your NS site to dev branch (see instructions in the wiki page "Nightscout with Loop")
+15. Bookmark the wiki page for future reference
 
 BUT, then you must wait.  You can't go any further with Loop operations until you get the RileyLink.  However, if you do all those things above while you wait...you will be ready to go as soon as the postman knocks on your door with the delivery.

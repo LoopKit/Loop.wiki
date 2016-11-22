@@ -3,7 +3,7 @@ Yes, waiting for RileyLink to arrive is extremely difficult.  PLEASE be patient,
 If you're really dying to do something while RileyLink ships:
 
 1.  Program your pump with your basal patterns
-2.  Make the pump settings required for Loop to work as given in the wiki page for "Loop won't turn Green"
+2.  Make the pump settings required for Loop to work as given in the wiki page "Loop fails to turn Green"
 3.  Update your iPhone's iOS and back it up
 4.  Update your Apple's OS X, if needed.  It has to be at least El Capitan (OS X 10.11.5)
 5.  Update your Apple Watch's OS (3.1)

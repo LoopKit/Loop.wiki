@@ -13,7 +13,7 @@ If you are initially starting the Loop app, wait about 15-30 minutes for the Loo
 * Double check your Pump ID (serial number) is correct
 * Double check that your G5 transmitter ID is correct (remember to update this when you change transmitters)
 * Loop may be having trouble communicating with the pump. Try a manual re-tune.  Move RileyLink closer to pump.
-* Check that the iPhone has bluetooth connection with RL. The RL's green light should remain on when bluetooth is connected with iPhone
+* Check that the iPhone has a bluetooth connection with RL. The RL's green light should remain on when BT is connected with iPhone
 
 # Check your Loop
 * Check that your Loop is set to "closed loop" on the settings

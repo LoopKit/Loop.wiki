@@ -12,6 +12,8 @@ As with all things diabetes, please make the change to closed-looping slowly and
 
 *****Version 1.1.2 of Loop has been released***** 
 
+You can build from the master branch of Loop.
 
+Recently, Loop's dev branch has been updated (11/24/16) with a fix for retrospective temp basal correction, x22 pump battery display in Loop has been added, and x23 pumps' IOB pill in NS has been fixed to show Loop's IOB.  Eventually, these updates will be merged into the Master branch.
 
 If you are using Loop and have Nightscout integration, you will likely need to update your dev branch of Nightscout as well.  On your Nightscout settings pane at the bottom, it should say 0.9.1-dev-20161023 or more recent.

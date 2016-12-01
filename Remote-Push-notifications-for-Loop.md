@@ -21,7 +21,7 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
 
  ![](https://github.com/Kdisimone/Loop/blob/master/pushover.jpg)
 
-![](https://github.com/Kdisimone/Loop/blob/master/warn.PNG)
+![](https://github.com/Kdisimone/Loop/blob/master/warn.jpg)
  
 ##Azure Notifications
 

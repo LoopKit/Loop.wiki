@@ -1,8 +1,6 @@
-While Loop app currently sends notifications locally on iPhone, its desirable for parents and care givers to get those messages remotely on their phone (iPhone, Android, Windows and Windows Phone).
+While Loop app currently sends notifications locally on Loop user's iPhone, parents and caregivers likely want those messages on their phones, too.
 
-Although NightScout gives access to information, such as Loop and Pump status, it's more practical to get important alerts (Bolus Failure, Low Reservoir or Low Battery) via push notifications remotely on caregiver/parent's phone.
-
-Currently we can achieve this goal via 2 options; Pushover service or using Azure notifications
+Currently we can achieve this via 2 options; Pushover service or using Azure notifications
 
 ##Pushover
 

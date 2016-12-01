@@ -1,6 +1,10 @@
 Yes, waiting for RileyLink to arrive is extremely difficult.  PLEASE be patient, since Loop CANNOT work without RileyLink.
 
-If you're really dying to do something while RileyLink ships:
+If you're really dying to do something while RileyLink ships, consider these things below.
+
+FIRST AND FOREMOST:  Get used to Medtronic pump and start using it before Loop.  Sometimes switching pumps will lead to a change in your settings (basals, boluses, etc) simply by the way the new cannula delivers insulin.  It's a great idea to use your Medtronic pump and sets before you ever begin Loop so that you can have one less variable when you do start looping.  At least you can check if you need to adjust basals, etc when you change to Medtronic pumping.  Same with Dexcom.  If you are new to Dexcom, start using it before Loop.  Get to familiar with things like compression lows, sensor variability, and calibration timing before Loop use.
+
+But, if you're familiar with your medtronic pump and dexcom, here's some ideas:
 
 1.  Program your pump with your basal patterns
 2.  Make the pump settings required for Loop to work as given in the wiki page "Loop fails to turn Green"

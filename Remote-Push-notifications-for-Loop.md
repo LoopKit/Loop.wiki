@@ -12,8 +12,12 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
 
 1. Signup for a [Pushover Account](http://pushover.net)
 2. Verify your account from the email they will send you
-3. Download the Pushover App to your iPhone or Android
-4. Add "pushover" to your existing ENABLE line on NS connection strings, and add the appropriate USER key and API keys from your Pushover account to the lines in your connection strings.  Screenshot below is an example for Loop users...you can customize as you wish.
+3. Download the Pushover App to your iPhone or Android and allow notifications from the app
+4. Add "pushover" to your existing ENABLE line on NS connection strings
+5. Add Loop extended settings (see image) 
+6. Add the appropriate USER key and API keys from your Pushover account to the lines in your connection strings.  Screenshot is an example for Loop users...you can customize as you wish.
+
+ ![](https://github.com/Kdisimone/Loop/blob/master/grilledcheese.jpg)
 
  ![](https://github.com/Kdisimone/Loop/blob/master/pushover.jpg)
  

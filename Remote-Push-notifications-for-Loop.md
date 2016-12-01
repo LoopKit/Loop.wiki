@@ -24,11 +24,17 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
  
 ##Azure Notifications
 
-To use this option, your NS site should be hosted on Azure platform.
-Using [Azure Notification Hub, Logic Apps and a simple native app [Loop Follow]](https://blogs.msdn.microsoft.com/alimaz/2016/09/22/azure-logic-apps-azure-sql-and-loop-better-together-part-ii/)
+To use this option, you need an app to register with an Azure notification hub and modify your Loop repo to send notifications directly to an Azure endpoint (API APP) as outlined here:
+[Using Azure Notification Hub, Logic Apps and a simple native app [Loop Follow]](https://blogs.msdn.microsoft.com/alimaz/2016/09/22/azure-logic-apps-azure-sql-and-loop-better-together-part-ii/)
 
 ![](https://msdnshared.blob.core.windows.net/media/2016/09/20160921_044556000_iOS-169x300.png)
 
 If there is enough interest from community this can turn into an official app [Follow App], including same graphs on Loop along with push notifications for all platforms.
 
 We are working on creating a template so you can easily deploy required Logic Apps and Notification Hub on Azure if you are interested in this option.
+
+**Update:**
+
+We are working on configuring push notification capabilities by leveraging a shared instance hosted on NightScout Foundation Azure subscription and a universal app for NightScout being developed by @aditmer:
+
+[https://github.com/aditmer/NightscoutHybridMobile](https://github.com/aditmer/NightscoutHybridMobile)

@@ -1,6 +1,6 @@
 While Loop app currently sends notifications locally on iPhone, its desirable for parents and care givers to get those messages remotely on their phone (iPhone, Android, Windows and Windows Phone).
 
-Although NightScout gives access to information such as Loop and Pump status its more practical to get important alerts (Bolus Failure, Low Reservoir or Low Battery) via push notifications remotely on caregiver/parent's phone.
+Although NightScout gives access to information, such as Loop and Pump status, it's more practical to get important alerts (Bolus Failure, Low Reservoir or Low Battery) via push notifications remotely on caregiver/parent's phone.
 
 Currently we can achieve this goal via 2 options; Pushover service or using Azure notifications
 
@@ -15,7 +15,7 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
 3. Download the Pushover App to your iPhone or Android
 4. Add "pushover" to your existing ENABLE line on NS connection strings, and add the appropriate USER key and API keys from your Pushover account to the lines in your connection strings.  Screenshot below is an example for Loop users...you can customize as you wish.
 
- 
+ ![](https://github.com/Kdisimone/Loop/blob/master/pushover.jpg)
  
 ##Azure Notifications
 

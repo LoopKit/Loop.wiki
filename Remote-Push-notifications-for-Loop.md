@@ -8,7 +8,7 @@ Currently we can achieve this goal via 2 options; Pushover service or using Azur
 
 Pushover is a paid service (but has a free 7-day trial period).  The cost is currently $4.99 flat, one-time fee per platform.  You can use it across all your personal devices (iPhones, iPads, etc) for the one fee per platform .  Android and iPhones and Desktop computers are on separate platforms.  So if your house has both Androids and iPhones that you wanted to receive notifications on, you would have to pay two flat fees.  
 
-You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-funnel-cake) for setup and make adjustments to you NS connection strings specific for Loop.  Information about the various alarm, alert, and notifications are in that link.
+You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-funnel-cake) for general Pushover setup with NS.  You will have to make some specific modifications for Loop-related alarms.
 
 1. Signup for a [Pushover Account](http://pushover.net)
 2. Verify your account from the email they will send you

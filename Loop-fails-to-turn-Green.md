@@ -16,7 +16,7 @@ If you are initially starting the Loop app, wait about 15-30 minutes for the Loo
 * Check that the iPhone has a bluetooth connection with RL. The RL's green light should remain on when BT is connected with iPhone
 
 # Check your Loop
-* Check that your Loop is set to "closed loop" on the settings
+* Check that your Loop is set to "closed loop" on the settings (although open loop should still turn green)
 * **Check that your CGM data is updating...if the CGM reading has a yellow alert showing, loop will stay grey**
 * Check that you don't have another Loop app running at the same time on same iPhone (for users who install multiple Loop apps)
 

@@ -5,6 +5,7 @@
 
 *Setup:*
 * add dexcom account under dexcom share upload in xdrip+
+* make sure to select the checkbox - upload to Dexcom Servers in xdrip+ 
 * add dexcom account details in loop, under settings -> services -> Dexcom Share
 * make sure 'G4 share receiver' is off
 

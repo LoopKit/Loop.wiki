@@ -33,6 +33,8 @@ No.  You can install apps you build on your own device without a paid account. H
 
 No, you can also try to run IOS on a virtual machine like VMWare. You can find a guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/). After installing just update the software, install XCode and follow the wiki. If you have problems connecting your Iphone to the VM it may be helpful to edit the virtual machine settings from USB 3.0 to USB 2.0.
 
+See additional guidance for Windows machines on the ["Loop Without a Mac" page](https://github.com/LoopKit/Loop/wiki/Loop-Without-a-Mac). 
+
 ### My pump is having trouble receiving temp basal from Loop.
 
 1. You must use Insulin Rate (not % of Basal) in order to be able to Loop. To set this on your MM pump, go to Basal -> Basal Setup -> Temp Basal Type -> Insulin Rate (U/H) 

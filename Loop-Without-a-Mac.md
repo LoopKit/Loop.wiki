@@ -1,6 +1,6 @@
 If you do not have a Mac computer, you can attempt to run macOS on a virtual machine, such as VMWare or VirtualBox. You can find a VMWare guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/) and a VirtualBox Windows guide [here](https://techsviewer.com/install-macos-sierra-virtualbox-windows/). After macOS successfully loads, install XCode and proceed as normal with the Loop documentation, until you need to connect your iPhone.
  
-If you have a Windows machine, it is recommended to try the VirtualBox guide first, as community members have had recent success (as of 12/1/16) with this route. 
+If you have a Windows machine, it is recommended to try the VirtualBox guide first, as community members have had recent success (as of 12/1/16) with this route on Windows 10. 
 
 **Using the Virtual Box Guide:**
 

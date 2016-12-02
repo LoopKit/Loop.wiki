@@ -2,11 +2,14 @@ If you are new to Loop, chances are good that you will need to update your Night
 
 ![](https://github.com/Kdisimone/Loop/blob/master/dev_branch.jpg)
 
-If you aren't, you will need to follow these directions to update your site.
+If you need to update, you can follow these directions to update your site.
 
 Copy, paste, and goto the one of the following links depending on which branch of cgm-remote-monitor you are running [replace "yourgithubname" with your actual GitHub user name]
+
 `https://github.com/yourgithubname/cgm-remote-monitor/compare/dev...nightscout:dev`
+
  or
+
 `https://github.com/yourgithubname/cgm-remote-monitor/compare/master...nightscout:master`
 
 

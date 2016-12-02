@@ -36,3 +36,7 @@ To check if the data upload is successful you can use a US version of the follow
 *Misc:*
 
 This is untested. Also there may be an update to xdrip+ which will have the option to switch between the `share2` and `shareous1` variables within the app.
+
+Update:
+
+This version of [xdrip+] (https://github.com/NightscoutFoundation/xDrip/tree/609f35bd1c9c42f0041da567ed6163fc7a81c717) has an option under 'dexcom share server upload' to select region if using a non-US dexcom account uncheck the 'Dexcom USA based account box'.

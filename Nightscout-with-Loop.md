@@ -21,3 +21,5 @@ If you are a remotely-monitoring parent and want to get some information about L
 ##NIGHTSCOUT OVERVIEW WITH LOOP
 
 ![Loop View](https://github.com/Kdisimone/Loop/blob/master/loop2.jpg)
+
+![](https://github.com/Kdisimone/Loop/blob/master/loop.jpg)

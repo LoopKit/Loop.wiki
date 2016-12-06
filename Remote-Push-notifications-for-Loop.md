@@ -12,7 +12,7 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
 2. Verify your account from the email they will send you
 3. Download the Pushover App to your iPhone or Android and allow notifications from the app
 4. Add "pushover" to your existing ENABLE line on NS connection strings
-5. Add Loop and or Pump alerts (see "Nightscout for Loop" wiki page for guides on adding those to NS)
+5. Add any alerts you'd like to your connection strings (Azure) or config vars (Heroku), if you haven't already. (see "Nightscout for Loop" wiki page for guides on adding Loop- and Pump- specific alerts to NS)
 6. Add the USER key and API keys from your Pushover account to the lines in your connection strings in order to determine what types of notifications you would like to receive.  Screenshot below has a brief description of the various alerts you enable by having the line populated...you can customize as you wish.  The example shows the PUSHOVER_USER_KEY line as being populated, but for Loop users this means you would get a notification every time a temp basal is set by Loop.  Most Loopers would probably get notification fatigue by that...so if you leave that line blank, you will not get those notifications.
 
  ![](https://github.com/Kdisimone/Loop/blob/master/pushover.jpg)

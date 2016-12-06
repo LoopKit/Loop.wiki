@@ -8,7 +8,7 @@ Need to set-up a brand new NS site?  Here's a quick guide for how to do that, bu
 
 ##Existing Nightscout Users
 
-If you already had a Nightscout site and would like to update it for Loop use, here's a quick guide for updating your site and adding the needed settings for Loop use.
+If you already had a Nightscout site and would like to update it for Loop use, here's a quick guide for updating your site and adding the needed settings for Loop use and alerts.
 
 [EXISTING NS USER GUIDE FOR LOOP](https://github.com/Kdisimone/Loop/blob/master/ExistingUserNS.pdf)
 

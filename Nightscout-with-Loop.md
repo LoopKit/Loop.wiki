@@ -1,4 +1,4 @@
-Nightscout is a fantastic tool to use with Loop.  It allows for easy remote monitoring of Loop activities, troubleshooting of Loop errors, database history of CGM, carbs, boluses, & temp basals, reports to analyze data trends and patterns.  Here are some helpful PDFs for various NS-related topics:
+Nightscout is a fantastic tool to use with Loop.  It allows for easy remote monitoring of Loop activities, troubleshooting of Loop errors, database history of CGM, carbs, boluses, & temp basals, reports to analyze data trends and patterns.  There is a NS app in your iPhone App Store, or you can use a web browser to view the data.  Here are some helpful PDFs for various NS-related topics:
 
 ##New Nightscout Users
 

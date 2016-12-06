@@ -17,3 +17,7 @@ If you already had a Nightscout site and would like to update it for Loop use, h
 If you are a remotely-monitoring parent and want to get some information about Loop errors, the Loop pill offers some useful information.
 
 [Loop Pill Error Codes and Troubleshooting](https://github.com/Kdisimone/Loop/blob/master/LoopPill.pdf)
+
+##NIGHTSCOUT OVERVIEW WITH LOOP
+
+![Loop View](https://github.com/Kdisimone/Loop/blob/master/loop2.jpg)

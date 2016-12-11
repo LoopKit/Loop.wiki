@@ -6,6 +6,4 @@ The link below is to a Loop guide.  The guide is managed in Google docs format a
 
 *Note to Editors: To Automatically Generate Heading Numbers use Google Docs Add-on called "Table of Contents" by (LumApps).*
 
-```
-[Add-ons] > [Get-add-ons…] > Search for "Table of Contents" (by LumApps)
-```
+    [Add-ons] > [Get-add-ons…] > Search for "Table of Contents" (by LumApps)

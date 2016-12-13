@@ -8,7 +8,7 @@ If you are initially starting the Loop app, wait about 15-30 minutes for the Loo
 * Your pump battery may be low.  Replace the battery.
 
 # Check your RileyLink 
-* Your RileyLink battery needs to be securely plugged in.
+* Your RileyLink battery needs to be securely plugged in, check those connections.
 * Your RileyLink battery needs adequate charge (usually for first time users...batteries aren't shipped fully charged)
 * Double check your Pump ID (serial number) is correct
 * Double check that your G5 transmitter ID is correct (remember to update this when you change transmitters)

@@ -20,76 +20,30 @@ For safety reasons, if your BG is predicted to be below the target glucose range
 
 ### Does Loop pull or use settings (basal profile, ISF, insulin-to-carb ratios) from the pump?
 
-Loop does not currently (8/24/2016) pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, users should make sure pump settings match the settings entered in Loop.
+Loop does not pull your pump's basal profile, ISF, or insulin to carb ratios from the pump.  Therefore, users should make sure pump settings match the settings entered in Loop.
 
 ### What is Amplitude? How can I find out more?
 
 It is a mobile analytics solution ([amplitude.com](http://amplitude.com)) that some users have used to track things like how often the loop completes successfully, how often reservoir and battery changes occur, how often the app is launched, and more. This is not required unless you'd like to keep track of that type of data.
 
 ### Do I need to pay for an account with the Apple Developer program to build and run Loop? 
-No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. (This appears not to be documented officially, but has been widely reported anecdotally, e.g. [here](https://www.reddit.com/r/jailbreak/comments/4hotx3/news_free_developer_account_installs_reduced_to_7/).)
+No.  You can install apps you build on your own device without a paid account. However, if you do not have a paid Apple Developer account ([$99/year](https://developer.apple.com/support/compare-memberships/)) the provisioning on your app will only last for 7 days, and you will have to rebuild and reinstall it weekly. 
 
-### Is it really necessary to have a Mac for developing the Loop app?
+### How often do I need to have an Apple computer to run Loop?
 
-No, you can also try to run IOS on a virtual machine like VMWare. You can find a guide [here](https://techsviewer.com/how-to-install-mac-os-x-el-capitan-on-vmware-on-pc/). After installing just update the software, install XCode and follow the wiki. If you have problems connecting your Iphone to the VM it may be helpful to edit the virtual machine settings from USB 3.0 to USB 2.0.
+An Apple computer is only needed during the initial build of the Loop app onto your iPhone.  After that, Loop can run without the need of the Apple computer.  HOWEVER if you wish to update your Loop app when new features are added, you will need access to the computer again to rebuild (i.e., update) the Loop app.  We highly recommend you have some form of regular access, at a minimum, to a compatible Apple computer in case a safety-related update is released for Loop.
 
-See additional guidance for Windows machines on the ["Loop Without a Mac" page](https://github.com/LoopKit/Loop/wiki/Loop-Without-a-Mac). 
+### My Loop is not working properly.
 
-### My pump is having trouble receiving temp basal from Loop.
+Check the wiki page to the right for "Loop Fails to Turn Green" to find troubleshooting steps.  Additionally, in the "Nightscout with Loop" wiki page, there are troubleshooting tips to help restart Loop if it fails.
 
-1. You must use Insulin Rate (not % of Basal) in order to be able to Loop. To set this on your MM pump, go to Basal -> Basal Setup -> Temp Basal Type -> Insulin Rate (U/H) 
-2. Make sure your pump is not suspended.
-3. Make sure you are not in the middle of a Square or Dual Wave bolus that you have entered manually into your pump.
-4. Check your battery. If it is showing 25% or less you may want to try a new one. Intermittent comms issues may be preventing the temp basal from being set.
-
-### Does loop work in mmoL as well as mg/dl?
+### Does Loop work in mmoL as well as mg/dl?
 
 Loop uses your preferred unit as set up in Apple Health. Open the Health app on your iOS device. Find Blood Glucose, then unit. You can switch this to your preference (regardless of the format used by the device that is sending BG to your phone). Once that is done make sure to have your Loop Target Range set to your targets in mmoL. If you were previously using mg/dl, go into Target Range under your Settings (in Loop) and delete them. Go out and then back in again and it will allow you to add your ranges as mmoL.
 
 ### What is the yellow exclamation point that sometimes appears next to my BG value in Loop?
 
 If you see this it means that you Dexcom is indicating that it needs attention. This could mean one of a few things including a request to calibrate. You can click on the BG value in Loop and it will open the Dexcom app. Once there you will be able to see what the alert is for specifically.
-
-### My Loop is reporting that it hasn't run in a while what could be wrong?
-
-There are a number of common things you can do to troubleshoot your issue take a look at some of the common troubleshooting paths below.
-
-
-**1. Bluetooth Communications Issues**
-
-Bluetooth issues are pretty hard to recognize as the application will look like it's working properly.  One way of testing is to use the RileyLink Configuration and Run a Tune.
-
-[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz / Tune] >..
-
-If this is successful run "Get Pump Model" as well.  If you are having communications issues you can always reset Bluetooth on your iPhone.  
-
-[Settings] > [Bluetooth]> [On/Off Toggle]  
-
-**2. CGM Data Issues**
-
-It's pretty easy to see if you are having issues reading your CGM data when using Dexcom G5.  The Latest CGM will tell you the last time it was read from the CGM.  The Dexcom G5 broadcasts every 5 minutes so if the date and time is older than 5 minutes you may be having communications issues with the G5.  Open the Dexcom App and take a look.  A Bluetooth reset can help here too..
-
-[Settings] > [Bluetooth]> [On/Off Toggle]
-
-**3. General App Issue**
-
-Sometimes the Loop App has an internal issue, and you may need to reset the App.  To do so just Kill the App by double pressing the [Home] Button and swiping [Up] on the Loop App.  Relaunch the Loop App and open the RileyLink Settings and Run Tune.
-
-[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
-
-It can take up to 11 minutes for Loop to collect both CGM and Pump Data needed to properly recommend temp basals and start "Looping".  Be Patient.
-
-**4. RileyLink not responding**
-
-If you've reset Bluetooth and the Loop App and still are having issues communicating with the pump you can power reset the RileyLink.  There is a small switch next to the power charging port.  This will shut off the RileyLink.  Turn the RileyLink off then back on to reset it.  Typically you will see solid Blue LED's that don't turn off if the RileyLink is not responding ([more info on RileyLink lights](https://github.com/ps2/rileylink#led-lights)).  If you reset the RileyLink be sure to run a Pump Tune when it is back on to initiate communications. 
-
-[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
-
-**5. Battery voltage low**
-
-Looping uses batteries (especially in older x22 pumps).  This is because we are asking the pump to use it's radio in a way that it was not originally intended.  That's ok, we just need to be mindful of the batteries.  If you are continually getting communications timeouts when running Commands from RileyLink, try and remember the last time you changed the battery in the pump.  Most users have found on x22 pumps a Lithium battery will last about 7 days.  After that it's hit or miss.  The pump screen will show that the battery is full but it will not be able to use it's radio.  Swap out the pump battery and run a RileyLink Tune..
-
-[Loop App] > [Settings] > Devices > [RileyLink] > Commands > [9xx.xx Mhz or Tune] > ..
 
 # Extra Loop UI Features
 

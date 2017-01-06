@@ -1,5 +1,3 @@
-PLACEHOLDER.  This page is in development.
-
 The most common new Loop user errors:
 
 * **Unaware of Bolus Wizard guard** - When you enter carbs for a meal, Loop will not suggest a bolus if you are under your target BG range or predicted to go below your target BG range.  You MUST customize your loop app prior to building it onto your iPhone if you want to change that guard.  Please see the Loop Guide for instructions on how to customize that feature.

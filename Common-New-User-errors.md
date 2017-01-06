@@ -1,5 +1,3 @@
-The most common new Loop user errors:
-
 * **Unaware of Bolus Wizard guard** - When you enter carbs for a meal, Loop will not suggest a bolus if you are under your target BG range or predicted to go below your target BG range.  You MUST customize your loop app prior to building it onto your iPhone if you want to change that guard.  Please see the Loop Guide for instructions on how to customize that feature.
 
 * **Repeated Carb Entries** - EVERY time you click "SAVE" on a carb entry, the carbs are saved into Loop and will be used for future temp basal and bolus recommendations by Loop.  Clicking "cancel" in the BOLUS WIZARD that appears after a carb entry WILL NOT cancel an already saved CARB entry.  PLEASE be careful not to duplicate carb entries.  You can delete or edit carb entries by clicking on the carb graph on the main Loop screen.

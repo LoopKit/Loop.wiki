@@ -16,7 +16,7 @@ When Loop calculates a recommended temp basal change, and the `Closed Loop` sett
 
 ### Why does Loop sometimes pop up the bolus screen after entering carbs, but other times it does not? 
 
-For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. If you want to learn how to customize code, you could change this setting by [following the instructions here](https://github.com/LoopKit/Loop/wiki/Code-Modifications#i-want-to-be-able-to-bolus-despite-being-below-the-bottom-of-my-target-range).
+For safety reasons, if your BG is predicted to be below the target glucose range you've specified it will not recommend that you bolus. If you want to learn how to customize code, you could change this setting by following the instructions in the Guide listed to the right of this FAQs.
 
 ### Does Loop pull or use settings (basal profile, ISF, insulin-to-carb ratios) from the pump?
 

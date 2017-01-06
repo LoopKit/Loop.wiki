@@ -1,4 +1,4 @@
-* **Not using their Medtronic Pump prior to Loop** - Getting some experience on your Medtronic pump is a critical step to successful looping.  TEST your basals, ISF, and carb ratios prior to Loop startup, because the chances are good that they will be different on medtronic infusion sets than they were in your previous pumping paradigm.
+* **Not using your Medtronic Pump prior to Loop** - Getting some experience on your Medtronic pump is a critical step to successful looping.  TEST your basals, ISF, and carb ratios prior to Loop startup, because the chances are good that they will be different on medtronic infusion sets than they were in your previous pumping paradigm.
 
 * **Unaware of Bolus Wizard guard** - When you enter carbs for a meal, Loop will not suggest a bolus if you are under your target BG range or predicted to go below your target BG range.  You MUST customize your loop app prior to building it onto your iPhone if you want to change that guard.  Please see the Loop Guide for instructions on how to customize that feature.
 

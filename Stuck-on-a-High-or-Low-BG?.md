@@ -2,7 +2,7 @@ Placeholder for expanded discussion about the causes, troubleshooting, and "fixi
 
 Loop's algorithm (math) for calculating what temp basal to set is based on your predicted eventual BG.  Loop compares your eventual BG to your target BG.  In simple terms, if your eventual BG is predicted to be below your target BG, Loop will suspend basal.  If your eventual BG is predicted to be above your target BG, Loop will increase your basal.
 
-So, while you may be currently above/below BG target, your EVENTUAL BG is what determines Loop actions (*unless you are below 55 mg/dl, in which case Loop will suspend regardless of the eventual BG).  And how does Loop determine your eventual BG?  Based on your user inputs.  So if Loop's behavior isn't "working" right, the solution will be within adjustments to the user inputs.
+So, while you may currently be above/below BG target, your EVENTUAL BG is what determines Loop actions (*unless you are below 55 mg/dl, in which case Loop will suspend regardless of the eventual BG).  And how does Loop determine your eventual BG?  Based on your user inputs.  So if Loop's behavior isn't "working" right, the solution will be within adjustment(s) to the user inputs.
 
 ### Stuck on a high BG?
 

@@ -4,6 +4,8 @@
 
 * **Repeated Carb Entries** - EVERY time you click "SAVE" on a carb entry, the carbs are saved into Loop and will be used for future temp basal and bolus recommendations by Loop.  Clicking "cancel" in the BOLUS WIZARD that appears after a carb entry WILL NOT cancel an already saved CARB entry.  PLEASE be careful not to duplicate carb entries.  You can delete or edit carb entries by clicking on the carb graph on the main Loop screen.
 
+* **Using Pump to enter carbs** - The Loop system does NOT use carbs entered from the pump interface.  You should enter carbs using the Loop app, so that Loop can use those entries for calculating temp basals properly.
+
 * **Priming and Site Changes** - There are two errors during infusion set changes common to new users.  Priming tubing WITHOUT an associated reservoir change and failing to complete the priming menu screen commands.  These are so important that they have their own wiki page here in Loop.  Please take the time to read up on site changes with Loop use.  Priming without an associated reservoir change will add incorrect IOB to your Loop and will need to be cleared out of the records.  There are instructions on how to do this on the wiki page.
 
 * **Trying to use Loop without Riley Link** - Everyone is so excited to use their Loop, and the build is fast.  However, the RileyLinks are so popular that they are usually the last piece of the Loop puzzle to arrive.  You cannot run Loop without the RileyLink.  Please don't try.

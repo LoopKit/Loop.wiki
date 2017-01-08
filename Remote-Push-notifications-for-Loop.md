@@ -35,3 +35,8 @@ We are working on creating a template so you can easily deploy required Logic Ap
 We are working on configuring push notification capabilities by leveraging a shared instance hosted on NightScout Foundation Azure subscription and a universal app for NightScout being developed by @aditmer:
 
 [https://github.com/aditmer/NightscoutHybridMobile](https://github.com/aditmer/NightscoutHybridMobile)
+
+Both [master and dev branches](https://github.com/amazaheri/Loop) have the changes to send push notifications for:
+* successful bolus
+* Loop notifications (Bolus failure, Low Battery, etc.)
+* Temp basals, current BG and eventual BG

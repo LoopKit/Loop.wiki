@@ -12,6 +12,12 @@ If you already had a Nightscout site and would like to update it for Loop use, h
 
 [EXISTING NS USER GUIDE FOR LOOP](https://github.com/Kdisimone/Loop/blob/master/ExistingUserNS.pdf)
 
+## mLab Database Maintenance
+
+Loop stores enough information on mLab that you will fill up your free storage quota within about 3-4 months of Loop use.  You will need to empty the documents from some of your collections periodically to keep NS working with Loop.  Here's a guide to help.
+
+[mLAB DATABASE MAINTENANCE GUIDE](https://github.com/Kdisimone/Loop/blob/master/mLab.pdf)  
+
 ##Troubleshooting cheat sheet for Loop using NS
 
 If you are a remotely-monitoring parent and want to get some information about Loop errors, the Loop pill offers some useful information.

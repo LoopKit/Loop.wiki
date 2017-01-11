@@ -20,8 +20,14 @@ BG momentum can also be a consideration when you calibrate a sensor that may hav
 ##Pump Basal Settings
 In the OpenAPS system, every basal is set...even those that are regularly scheduled basal.  However, Loop is different.  When Loop calculates that no temp basal needs to be set, it cancels any running temp basal and the pump will default to the basal pattern programmed IN THE PUMP.  It does not default to the basal rate you have programmed in the Loop app.  Therefore, please remember to update your pump settings to match Loop app.  Not only will you have better Loop results, but it will be safer in the event Loop fails that your pump defaults to the settings you have been using.
 
+##Carb entries
+If you enter a carb entry, press save, and then decide during the bolus screen that you'd like to change something about the carbs...you must go back and EDIT the original carb entry.  Do not simply press "cancel" on the bolus screen and start with a new carb entry.  Once you press "save" on a carb entry, it is saved and will be a part of Loop calculations for temp basals and boluses unless you edit/delete it.
+
 ##Endocrinology Appointments
 While not a "safety" issue exactly, your endocrinologist may be concerned about the lack of data s/he is able to download from your Looping pump.  Typically, Loop pumps only hold about 3 days worth of data.  Your doctor may not feel like they have enough information to feel comfortable with the system.  Therefore, you may want to print out Nightscout reports to bring with you to endocrinology appointments so that your doctor's concerns about data and safety are addressed.
+
+##mmol units
+If you use mmol units, double check that you have used decimal points for your BG targets.  Don't enter 55 when you really wanted 5.5 mmol
 
 ##Lipo batteries
 RileyLink uses lipo batteries.  Keep the battery protected from puncture or damage.

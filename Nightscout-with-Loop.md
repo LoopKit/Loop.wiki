@@ -6,11 +6,17 @@ Need to set-up a brand new NS site?  Here's a quick guide for how to do that, bu
 
 [NEW NS USER GUIDE FOR LOOP](https://github.com/Kdisimone/Loop/blob/master/NewUserNS.pdf)
 
-##Existing Nightscout Users
+##Existing Nightscout Users, New to Loop
 
 If you already had a Nightscout site and would like to update it for Loop use, here's a quick guide for updating your site and adding the needed settings for Loop use and alerts.
 
 [EXISTING NS USER GUIDE FOR LOOP](https://github.com/Kdisimone/Loop/blob/master/ExistingUserNS.pdf)
+
+##Switching from Azure to Heroku for Loop users
+
+If you already had a Nightscout site on Azure, but now want to migrate to Heroku without losing old data, here's a quick guide for making the transition.
+
+[AZURE TO HEROKU GUIDE](https://github.com/Kdisimone/Loop/blob/master/azuretoheroku.pdf)
 
 ## mLab Database Maintenance
 

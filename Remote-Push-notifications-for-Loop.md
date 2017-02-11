@@ -1,6 +1,25 @@
 While Loop app currently sends notifications locally on Loop user's iPhone, parents and caregivers likely want those messages on their phones, too.
 
-Currently we can achieve this via 2 options; Pushover service or using Azure notifications
+Currently we can achieve this via 2 options; [Loop Follow app](https://github.com/amazaheri/Loop-Follow) or Pushover service
+
+## Loop-Follow
+The Loop-Follow application is a simple iOS app written in Swift that accepts notifications from Loop and are powered by Azure. The setup for the Loop-Follow application iOS portion is a little more involved than setting up the Loop application.
+
+For more background read this [blog post](https://blogs.msdn.microsoft.com/alimaz/2016/09/22/azure-logic-apps-azure-sql-and-loop-better-together-part-ii/)
+
+![](https://msdnshared.blob.core.windows.net/media/2016/09/20160922_152515000_iOS-169x300.png)
+![](https://msdnshared.blob.core.windows.net/media/2016/09/20160921_044556000_iOS-169x300.png)
+
+Its more challenging to setup Loop-Follow due to the nature of using Push notifications and requiring some special provisioning on both the iOS side and the Azure configuration so they talk to each other.
+
+In this wiki we will setup the Loop-Follow iOS portion and configure our Azure notification hub to send a test message.
+
+Prior to setting up the Loop-Follow Application we need to create a provisioning profile that we will use in XCode to compile/deploy the Loop-Follow application.
+
+For future releases we are planning to use a shared Push notification service hosted on NightScout Foundation Azure subscription to simplify the process and make it available to Loop users not using Azure and also a free service comparing to Push Over with more flexibility!
+
+For instructions go to [wiki](https://github.com/amazaheri/Loop-Follow/wiki)
+
 
 ##Pushover
 
@@ -18,25 +37,3 @@ You can follow this [guide](http://www.nightscout.info/wiki/labs/pushover-in-fun
  ![](https://github.com/Kdisimone/Loop/blob/master/pushover.jpg)
 
 ![](https://github.com/Kdisimone/Loop/blob/master/warn.jpg)
- 
-##Azure Notifications
-
-To use this option, you need an app to register with an Azure notification hub and modify your Loop repo to send notifications directly to an Azure endpoint (API APP) as outlined here:
-[Using Azure Notification Hub, Logic Apps and a simple native app [Loop Follow]](https://blogs.msdn.microsoft.com/alimaz/2016/09/22/azure-logic-apps-azure-sql-and-loop-better-together-part-ii/)
-
-![](https://msdnshared.blob.core.windows.net/media/2016/09/20160921_044556000_iOS-169x300.png)
-
-If there is enough interest from community this can turn into an official app [Follow App], including same graphs on Loop along with push notifications for all platforms.
-
-We are working on creating a template so you can easily deploy required Logic Apps and Notification Hub on Azure if you are interested in this option.
-
-**Update:**
-
-We are working on configuring push notification capabilities by leveraging a shared instance hosted on NightScout Foundation Azure subscription and a universal app for NightScout being developed by @aditmer:
-
-[https://github.com/aditmer/NightscoutHybridMobile](https://github.com/aditmer/NightscoutHybridMobile)
-
-Both [master and dev branches](https://github.com/amazaheri/Loop) have the changes to send push notifications for:
-* successful bolus
-* Loop notifications (Bolus failure, Low Battery, etc.)
-* Temp basals, current BG and eventual BG

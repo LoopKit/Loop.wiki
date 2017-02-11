@@ -18,7 +18,7 @@ Prior to setting up the Loop-Follow Application we need to create a provisioning
 
 For future releases we are planning to use a shared Push notification service hosted on NightScout Foundation Azure subscription to simplify the process and make it available to Loop users not using Azure and also a free service comparing to Push Over with more flexibility!
 
-For instructions go to [wiki](https://github.com/amazaheri/Loop-Follow/wiki)
+For instructions go to [wiki](https://github.com/amazaheri/Loop-Follow/wiki) or join the conversation on [gitter](https://gitter.im/LoopKit/Follow)
 
 
 ##Pushover

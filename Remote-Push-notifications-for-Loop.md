@@ -2,8 +2,8 @@ While Loop app currently sends notifications locally on Loop user's iPhone, pare
 
 Currently we can achieve this via 2 options; [Loop Follow app](https://github.com/amazaheri/Loop-Follow) or Pushover service
 
-## Loop-Follow
-The Loop-Follow application is a simple iOS app written in Swift that accepts notifications from Loop and is powered by Azure. The setup for the Loop-Follow application iOS portion is a little more involved than setting up the Loop application.
+## Loop Follow
+The Loop Follow application is a simple iOS app written in Swift that accepts notifications from Loop and is powered by Azure. The setup for the Loop Follow application iOS portion is a little more involved than setting up the Loop application.
 
 For more background read this [blog post](https://blogs.msdn.microsoft.com/alimaz/2016/09/22/azure-logic-apps-azure-sql-and-loop-better-together-part-ii/)
 

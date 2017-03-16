@@ -18,7 +18,7 @@ For future releases we are planning to use a shared Push notification service ho
 For instructions go to [wiki](https://github.com/amazaheri/Loop-Follow/wiki) or join the conversation on [gitter](https://gitter.im/LoopKit/Follow)
 
 
-##Pushover
+## Pushover
 
 Pushover is a paid service (but has a free 7-day trial period).  The cost is currently $4.99 flat, one-time fee per platform.  You can use it across all your personal devices (iPhones, iPads, etc) for the one fee per platform .  Android and iPhones and Desktop computers are on separate platforms.  So if your house has both Androids and iPhones that you wanted to receive notifications on, you would have to pay two flat fees.  
 

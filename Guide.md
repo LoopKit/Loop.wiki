@@ -1,3 +1,5 @@
+**DEPRECATED: Please visit the new [Loop Docs](https://loopkit.github.io/loopdocs/) site **
+
 The link below is to a Loop guide.  The guide is managed in Google docs format and is freely editable by all, please help contribute where you can. 
 
 [PDF Version](https://docs.google.com/document/d/10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto/export?format=pdf) (may take a few seconds to live render document from Google)

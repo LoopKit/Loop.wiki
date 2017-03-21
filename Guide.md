@@ -1,4 +1,4 @@
-**DEPRECATED: Please visit the new [Loop Docs](https://loopkit.github.io/loopdocs/) site **
+# DEPRECATED: Please visit the new [Loop Docs](https://loopkit.github.io/loopdocs/) site
 
 The link below is to a Loop guide.  The guide is managed in Google docs format and is freely editable by all, please help contribute where you can. 
 

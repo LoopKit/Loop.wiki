@@ -6,6 +6,7 @@ If you are initially starting the Loop app, wait about 15-30 minutes for the Loo
 * Your Remote ID options on your pump needs to be "on" with a code (any code) entered.
 * Your pump cannot be suspended.  Resume insulin deliveries.
 * Your pump battery may be low.  Replace the battery.
+* If you have a model 523 or 723 pump, you may need to turn on the pump's sensor, even if you are using a Dexcom. Do that, then go into Loop settings, RileyLink settings (press the >), MySentryPair and follow instructions.
 
 # Check your RileyLink 
 * Your RileyLink battery needs to be securely plugged in, check those connections.

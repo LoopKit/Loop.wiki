@@ -16,5 +16,5 @@ To submit a change, the following best practices are recommended:
   * `git push https://github.com/<user>/LoopKit bugfix/<bug number>`
 * The previous command will emit a GitHub URL where you can review your branch's changes against the source branch.
 * If further changes are needed, either make more commits and repeat the previous command to push them to your branch, or amend your commit with `git commit --amend` and update your branch with `git push --force`.
-* When happy with your change, open a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). See here for the current dev pull request page: [dev pull request](https://github.com/LoopKit/LoopWorkspace/pulls)
+* When happy with your change, open a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). See here for the current dev Pull Request page: [dev Pull Request](https://github.com/LoopKit/LoopWorkspace/pulls)
 * Once reviewed, your Pull Request will be merged by a user with write access.  

@@ -6,13 +6,12 @@ For building and using Loop, please go to [loopdocs.org](http://loopdocs.org)
 If you wish to make additional code changes to Loop beyond what is included in the standard releases, here are some things that might be useful.
 
 * Most users build from [`LoopWorkspace`](https://github.com/LoopKit/LoopWorkspace), which uses [git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) to tie together all the repositories that make up Loop. This allows most users to clone and build from a single repository, without having to bother with tools like [`carthage`](https://github.com/Carthage/Carthage) to manage dependencies.
-[image](https://drive.google.com/file/d/1O8GBnBxIFWAgOavTSAZfe5OnODMTBr13/view?usp=sharing)
 * [`LoopWorkspace`](https://github.com/LoopKit/LoopWorkspace)'s submodule commits are updated periodically, separate from changes to individual repositories. The upshot of this is that having a PR merged into [`LoopKit`](https://github.com/LoopKit/LoopKit)'s `dev` branch does not make it immediately available in [`LoopWorkspace`](https://github.com/LoopKit/LoopWorkspace)'s `dev` branch.
 * Most development should happen in the `dev` branch of each repository, with the `master` branch acting as the release branch for the current version.
 * DIY Loop and [Tidepool Loop](https://www.tidepool.org/automated-insulin-dosing) are both being worked on independently, with commits generally being merged in both directions. More often than not changes are first merged from Tidepool into DIY Loop and then back into Tidepool, but not always.
 
 To submit a change, the following best practices are recommended:
-* Start from an up-to-date copy of the branch you wish to make changes against, usually [`dev`](https://github.com/LoopKit/LoopWorkspace/tree/dev).
+* Start from an up-to-date copy of the branch you wish to make changes against, usually `[dev]`(https://github.com/LoopKit/LoopWorkspace/tree/dev).
 * When ready, commit your changes locally, and push to a branch on your fork, e.g.:
   * `git push https://github.com/<user>/LoopKit bugfix/<bug number>`
 * The previous command will emit a GitHub URL where you can review your branch's changes against the source branch.

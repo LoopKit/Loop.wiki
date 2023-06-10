@@ -11,7 +11,7 @@ If you wish to make additional code changes to Loop beyond what is included in t
 * DIY Loop and [Tidepool Loop](https://www.tidepool.org/automated-insulin-dosing) are both being worked on independently, with commits generally being merged in both directions. More often than not changes are first merged from Tidepool into DIY Loop and then back into Tidepool, but not always.
 
 To submit a change, the following best practices are recommended:
-* Start from an up-to-date copy of the branch you wish to make changes against, usually `[dev]`(https://github.com/LoopKit/LoopWorkspace/tree/dev).
+* Start from an up-to-date copy of the branch you wish to make changes against, usually [dev](https://github.com/LoopKit/LoopWorkspace/tree/dev).
 * When ready, commit your changes locally, and push to a branch on your fork, e.g.:
   * `git push https://github.com/<user>/LoopKit bugfix/<bug number>`
 * The previous command will emit a GitHub URL where you can review your branch's changes against the source branch.

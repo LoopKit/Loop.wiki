@@ -13,7 +13,7 @@ If you wish to make additional code changes to Loop beyond what is included in t
 
 To submit a change, the following best practices are recommended:
 * Start from an up-to-date copy of the branch you wish to make changes against, usually `dev`.
-![image](https://drive.google.com/file/d/1QCJogb-y6RtZH4AxCJ6XcUQqDFte9gy1/view?usp=sharing)
+[image](https://drive.google.com/file/d/1QCJogb-y6RtZH4AxCJ6XcUQqDFte9gy1/view?usp=sharing)
 * When ready, commit your changes locally, and push to a branch on your fork, e.g.:
   * `git push https://github.com/<user>/LoopKit bugfix/<bug number>`
 * The previous command will emit a GitHub URL where you can review your branch's changes against the source branch.
